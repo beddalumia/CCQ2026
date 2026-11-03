@@ -360,13 +360,20 @@ transition: none
 
   </v-clicks>
 
+
   </div>
 
   <div class="grid-item col-span-3 ml-6 relative h-90 img-stack">
   <img src="/images/fock_geometry_0.svg" class="absolute top-0 left-0 w-full" v-click.hide="2" />
   <img src="/images/fock_geometry_1.svg" class="absolute top-0 left-0 w-full" v-click="[2, 3]" />
   <img src="/images/fock_geometry_2.svg" class="absolute top-0 left-0 w-full" v-click="[3, 4]" />
-  <img src="/images/fock_geometry_3.svg" class="absolute top-0 left-0 w-full" v-click="4" />
+  <img src="/images/fock_geometry_Q.svg" class="absolute top-0 left-0 w-full" v-click="[4, 5]" />
+  <img src="/images/fock_geometry_3.svg" class="absolute top-0 left-0 w-full" v-click="5" />
+  <div v-click="5" class="absolute left-0 w-full text-center" style="top: 312px">
+
+  $T_\rho \;\geq\; Q_\rho \;\geq\; E_\rho$
+
+  </div>
   </div>
 
 </div>
