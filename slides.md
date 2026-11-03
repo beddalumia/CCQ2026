@@ -1376,7 +1376,7 @@ transition: slide-up
 
 <v-clicks>
 
-- We verify that spin-singlet entanglement is **closely connected to the pseudogap** (thermal death exactly at $T^*$, in DΓA...)
+- We verify that spin-singlet entanglement is **closely connected to the pseudogap** (thermal death around $T^*$, in DΓA...)
 
 - Both DΓA and the cold atom experiment find it **confined to nearest neighbors**   
   -> like in Heisenberg-type magnets
