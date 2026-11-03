@@ -1285,27 +1285,6 @@ transition: slide-up
 
 ---
 layout: default
-title: Thermal death of accessible entanglement
----
-
-<div class="neversink-sky-light-scheme ns-c-bind-scheme"> 
-
-# &nbsp; Thermal death of accessible entanglement
-</div>
-
-<div class="flex justify-center mt-6">
-<img src="/images/Thermal_Death_Teaser.svg" class="h-100 w-auto" />
-</div>
-
-<!--
-Spin-singlet entanglement dies above T*: is this a general feature of accessible entanglement?
-
-- fermionic entanglement, with all charge fluctuations, is robust at all temperatures
-- restricted to local operations (superselection rules), it has a sudden thermal death
--->
-
----
-layout: default
 title: Hubbard dimer at finite temperature
 ---
 
@@ -1321,6 +1300,27 @@ title: Hubbard dimer at finite temperature
 <div class="absolute bottom-5 left-0 right-0 text-center">
 <kbd> E. Zavatti, G. Bellomia, and M. Capone, arXiv:2605.18494 (2026) </kbd>
 </div>
+
+---
+layout: default
+title: Thermal death of accessible entanglement
+---
+
+<div class="neversink-sky-light-scheme ns-c-bind-scheme"> 
+
+# &nbsp; Thermal death of accessible entanglement
+</div>
+
+<div class="flex justify-center mt-6">
+<img src="/images/Thermal_Death_Teaser.svg" class="h-100 w-auto" />
+</div>
+
+<!--
+The dimer shows a sudden thermal death of accessible entanglement (and of magic), while nongaussianity survives: is this general, beyond the dimer?
+
+- fermionic entanglement, with all charge fluctuations, is robust at all temperatures
+- restricted to local operations (superselection rules), it has a sudden thermal death
+-->
 
 ---
 layout: default
