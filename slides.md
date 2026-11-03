@@ -250,7 +250,7 @@ title: Open systems
 
 <div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
 
-  <div class="grid-item grid-col-span-2 h-100"><img src="/images/open_system.png" class="h-full w-auto ml-3.5" /></div>
+  <div class="grid-item grid-col-span-2 h-100"><img src="/images/open_system.svg" class="h-full w-auto ml-3.5" /></div>
 
   <div class="grid-item grid-col-span-2 ml-7"> 
 
@@ -580,7 +580,7 @@ title: Zero temperature
 
 <div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
 
-  <div class="grid-item grid-col-span-2 h-100"><img src="/images/open_system_env.png" class="h-full w-auto ml-3.5" /></div>
+  <div class="grid-item grid-col-span-2 h-100"><img src="/images/open_system_env.svg" class="h-full w-auto ml-3.5" /></div>
 
   <div class="grid-item grid-col-span-2 ml-7"> 
 
