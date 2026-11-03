@@ -721,7 +721,7 @@ title: Neel transition on the honeycomb lattice
 ---
 layout: image-right
 title: Paramagnetic MIT
-image: /images/pm_mit_square.png
+image: /images/pm_mit_square.svg
 backgroundSize: contain
 ---
 
