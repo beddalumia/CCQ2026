@@ -375,7 +375,7 @@ z
      </g>
     </g>
    </g>
-   <g id="line2d_8">
+   <g id="line2d_8" visibility="hidden">
     <path d="M 50.04 227.399731 
 L 52.064242 213.088081 
 L 54.088485 201.919192 
@@ -478,7 +478,7 @@ L 248.415758 41.493333
 L 250.44 40.187879 
 " clip-path="url(#p8b4291987d)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #ffffff; stroke-width: 1.5"/>
    </g>
-   <g id="line2d_9">
+   <g id="line2d_9" visibility="hidden">
     <path d="M 95.633651 232.96 
 L 93.561212 230.929293 
 L 91.247792 228.898586 
@@ -886,7 +886,7 @@ z
      </g>
     </g>
    </g>
-   <g id="line2d_18">
+   <g id="line2d_18" visibility="hidden">
     <path d="M 313.8 212.177688 
 L 314.807035 161.304322 
 L 315.81407 123.203417 
@@ -985,7 +985,7 @@ L 514.2 196.783384
 L 514.2 196.783384 
 " clip-path="url(#p695845c35b)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #ffffff; stroke-width: 1.5"/>
    </g>
-   <g id="line2d_19">
+   <g id="line2d_19" visibility="hidden">
     <path d="M 514.2 232.96 
 L 514.2 227.908744 
 L 474.925628 225.888241 
@@ -1480,7 +1480,7 @@ iVBORw0KGgoAAAANSUhEUgAAARcAAAEYCAYAAAB2hbIBAABYSklEQVR4nO19C3YjS6ikJPvOlmYjs9vZ
      </g>
     </g>
    </g>
-   <g id="line2d_28">
+   <g id="line2d_28" visibility="hidden">
     <path d="M 598.707739 31.92 
 L 599.714774 35.961005 
 L 600.721809 38.991759 
@@ -1586,7 +1586,7 @@ L 777.96 196.590955
 L 777.96 196.590955 
 " clip-path="url(#p5a7d5a28d3)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #ffffff; stroke-width: 1.5"/>
    </g>
-   <g id="line2d_29">
+   <g id="line2d_29" visibility="hidden">
     <path d="M 777.96 232.96 
 L 777.96 229.929246 
 L 769.903719 228.918995 
@@ -1826,7 +1826,7 @@ z
   </clipPath>
  </defs>
 </svg>
-<g transform="translate(150.24 25.92)"><g
+<g transform="translate(150.24 19.92)"><g
      aria-label="quantum nongaussianity"
      id="text2"
      style="font-size:15.6px;font-family:'DejaVu Sans';text-anchor:middle">
@@ -2268,7 +2268,7 @@ z
      </g>
     </g>
    </g>
-   <g id="line2d_8">
+   <g id="line2d_8" visibility="hidden">
     <path d="M 50.04 227.399731 
 L 52.064242 213.088081 
 L 54.088485 201.919192 
@@ -2371,7 +2371,7 @@ L 248.415758 41.493333
 L 250.44 40.187879 
 " clip-path="url(#p8b4291987d)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #ffffff; stroke-width: 1.5"/>
    </g>
-   <g id="line2d_9">
+   <g id="line2d_9" visibility="hidden">
     <path d="M 95.633651 232.96 
 L 93.561212 230.929293 
 L 91.247792 228.898586 
@@ -2779,7 +2779,7 @@ z
      </g>
     </g>
    </g>
-   <g id="line2d_18">
+   <g id="line2d_18" visibility="hidden">
     <path d="M 313.8 212.177688 
 L 314.807035 161.304322 
 L 315.81407 123.203417 
@@ -2878,7 +2878,7 @@ L 514.2 196.783384
 L 514.2 196.783384 
 " clip-path="url(#p695845c35b)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #ffffff; stroke-width: 1.5"/>
    </g>
-   <g id="line2d_19">
+   <g id="line2d_19" visibility="hidden">
     <path d="M 514.2 232.96 
 L 514.2 227.908744 
 L 474.925628 225.888241 
@@ -3373,7 +3373,7 @@ iVBORw0KGgoAAAANSUhEUgAAARcAAAEYCAYAAAB2hbIBAABYSklEQVR4nO19C3YjS6ikJPvOlmYjs9vZ
      </g>
     </g>
    </g>
-   <g id="line2d_28">
+   <g id="line2d_28" visibility="hidden">
     <path d="M 598.707739 31.92 
 L 599.714774 35.961005 
 L 600.721809 38.991759 
@@ -3479,7 +3479,7 @@ L 777.96 196.590955
 L 777.96 196.590955 
 " clip-path="url(#p5a7d5a28d3)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #ffffff; stroke-width: 1.5"/>
    </g>
-   <g id="line2d_29">
+   <g id="line2d_29" visibility="hidden">
     <path d="M 777.96 232.96 
 L 777.96 229.929246 
 L 769.903719 228.918995 
@@ -3719,7 +3719,7 @@ z
   </clipPath>
  </defs>
 </svg>
-<g transform="translate(424 25.92)"><g
+<g transform="translate(424 19.92)"><g
      aria-label="spin-singlet entanglement"
      id="text2"
      style="font-size:15.6px;font-family:'DejaVu Sans';text-anchor:middle">
@@ -4170,7 +4170,7 @@ z
      </g>
     </g>
    </g>
-   <g id="line2d_8">
+   <g id="line2d_8" visibility="hidden">
     <path d="M 50.04 227.399731 
 L 52.064242 213.088081 
 L 54.088485 201.919192 
@@ -4273,7 +4273,7 @@ L 248.415758 41.493333
 L 250.44 40.187879 
 " clip-path="url(#p8b4291987d)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #ffffff; stroke-width: 1.5"/>
    </g>
-   <g id="line2d_9">
+   <g id="line2d_9" visibility="hidden">
     <path d="M 95.633651 232.96 
 L 93.561212 230.929293 
 L 91.247792 228.898586 
@@ -4681,7 +4681,7 @@ z
      </g>
     </g>
    </g>
-   <g id="line2d_18">
+   <g id="line2d_18" visibility="hidden">
     <path d="M 313.8 212.177688 
 L 314.807035 161.304322 
 L 315.81407 123.203417 
@@ -4780,7 +4780,7 @@ L 514.2 196.783384
 L 514.2 196.783384 
 " clip-path="url(#p695845c35b)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #ffffff; stroke-width: 1.5"/>
    </g>
-   <g id="line2d_19">
+   <g id="line2d_19" visibility="hidden">
     <path d="M 514.2 232.96 
 L 514.2 227.908744 
 L 474.925628 225.888241 
@@ -5275,7 +5275,7 @@ iVBORw0KGgoAAAANSUhEUgAAARcAAAEYCAYAAAB2hbIBAABYSklEQVR4nO19C3YjS6ikJPvOlmYjs9vZ
      </g>
     </g>
    </g>
-   <g id="line2d_28">
+   <g id="line2d_28" visibility="hidden">
     <path d="M 598.707739 31.92 
 L 599.714774 35.961005 
 L 600.721809 38.991759 
@@ -5381,7 +5381,7 @@ L 777.96 196.590955
 L 777.96 196.590955 
 " clip-path="url(#p5a7d5a28d3)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #ffffff; stroke-width: 1.5"/>
    </g>
-   <g id="line2d_29">
+   <g id="line2d_29" visibility="hidden">
     <path d="M 777.96 232.96 
 L 777.96 229.929246 
 L 769.903719 228.918995 
@@ -5621,7 +5621,7 @@ z
   </clipPath>
  </defs>
 </svg>
-<g transform="translate(697.76 25.92)"><g
+<g transform="translate(697.76 19.92)"><g
      aria-label="magic"
      id="text2"
      style="font-size:15.6px;font-family:'DejaVu Sans';text-anchor:middle">

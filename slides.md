@@ -1298,7 +1298,7 @@ title: Hubbard dimer at finite temperature
 </div>
 
 <div class="absolute bottom-5 left-0 right-0 text-center">
-<kbd> E. Zavatti, G. Bellomia, and M. Capone, arXiv:2605.18494 (2026) </kbd>
+<kbd> Adapted from E. Zavatti, G. Bellomia, and M. Capone, arXiv:2605.18494 (2026) </kbd>
 </div>
 
 ---
@@ -1410,7 +1410,7 @@ title: Backup quantum nongaussianity
 </div>
 
 <div class="absolute bottom-5 left-0 right-0 text-center">
-<kbd> E. Zavatti, G. Bellomia, and M. Capone, arXiv:2605.18494 (2026) </kbd>
+<kbd> Adapted from E. Zavatti, G. Bellomia, and M. Capone, arXiv:2605.18494 (2026) </kbd>
 </div>
 
 ---
