@@ -519,18 +519,6 @@ title: Local nonfreeness
 
   <div class="grid-item grid-col-span-2 ml-7">
 
-  <div v-click="2">
-
-  $$
-  \mathcal{N}(\rho_i) = \underbrace{S({\color{#D8760E}\gamma_\rho}) + S({\color{#D848EE}\mathbb{1}-\gamma_\rho})}_{s_{i\uparrow}\,+\,s_{i\downarrow}} - \underbrace{S(\rho_i)}_{s_i}
-  $$
-
-  $$
-  {\color{#D8760E}\gamma_\rho} = \begin{pmatrix} {\color{#D8760E}\langle n_{i\uparrow}\rangle} & 0 \\ 0 & {\color{#D8760E}\langle n_{i\downarrow}\rangle} \end{pmatrix}
-  $$
-
-  </div>
-
   <div class="relative h-44 img-stack">
 
   <div class="absolute top-0 left-0 w-full" v-click.hide="2">
@@ -556,6 +544,18 @@ title: Local nonfreeness
   $$
 
   </div>
+
+  </div>
+
+  <div v-click="2">
+
+  $$
+  \mathcal{N}(\rho_i) = \underbrace{S({\color{#D8760E}\gamma_\rho}) + S({\color{#D848EE}\mathbb{1}-\gamma_\rho})}_{s_{i\uparrow}\,+\,s_{i\downarrow}} - \underbrace{S(\rho_i)}_{s_i}
+  $$
+
+  $$
+  {\color{#D8760E}\gamma_\rho} = \begin{pmatrix} {\color{#D8760E}\langle n_{i\uparrow}\rangle} & 0 \\ 0 & {\color{#D8760E}\langle n_{i\downarrow}\rangle} \end{pmatrix}
+  $$
 
   </div>
 
