@@ -1240,7 +1240,7 @@ transition: none
 
 </div>
 
-<div class="grid w-full h-fit grid-cols-3 grid-rows-1 mt-7 mb-auto">
+<div class="grid w-full h-fit grid-cols-3 grid-rows-1 mt-7 mb-auto" style="grid-template-rows: 396px auto">
 <div class="grid-item grid-col-span-2 pt-10 mb-16.3"><img src="/images/doped_sym_neg.svg" width=525/></div>
 <div class="grid-item grid-col-span-1 ml-1 mr-2">
 
@@ -1295,7 +1295,7 @@ transition: slide-up
 
 </div>
 
-<div class="grid w-full h-fit grid-cols-3 grid-rows-1 mt-7 mb-auto">
+<div class="grid w-full h-fit grid-cols-3 grid-rows-1 mt-7 mb-auto" style="grid-template-rows: 396px auto">
 <div class="grid-item grid-col-span-2 pt-10 mb-18"><img src="/images/doped_sym_inset.svg" width=525/></div>
 <div class="grid-item grid-col-span-1 text-left">
 
