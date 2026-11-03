@@ -138,7 +138,7 @@ For **strongly correlated fermions** we focus on two of them:
 </div>
 
 ---
-layout: image-left
+layout: image-right
 title: Pure versus mixed states
 image: /images/mps_peps_crop.svg
 backgroundSize: contain
@@ -708,15 +708,15 @@ title: Neel transition on the honeycomb lattice
 </div>
 
 ---
-layout: image-left
-title: Paramagnetic Mott transition
+layout: image-right
+title: Paramagnetic MIT
 image: /images/pm_mit_square.png
 backgroundSize: contain
 ---
 
 <div class="neversink-emerald-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Paramagnetic Mott transition
+# &nbsp; Paramagnetic MIT
 </div>
 
 <br />
