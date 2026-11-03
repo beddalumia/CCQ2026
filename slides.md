@@ -230,7 +230,7 @@ title: Nongaussianity
 
 <div class="absolute bottom-4 left-14">
 <kbd> <sup>1</sup> A. D. Gottlieb and N. J. Mauser, PRL <b>95</b>, 123003 (2005) </kbd><br/>
-<kbd> L. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd>
+<kbd> D. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd>
 </div>
 
 <!--
@@ -470,7 +470,7 @@ title: No local quantum correlations
 </div>
 
 <div class="absolute bottom-4 left-14">
-<kbd> <sup>1</sup> L. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd><br/>
+<kbd> <sup>1</sup> D. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd><br/>
 <kbd v-click="2"> <sup>2</sup> H. Ollivier and W. H. Zurek, PRL <b>88</b>, 017901 (2001) </kbd>
 </div>
 
