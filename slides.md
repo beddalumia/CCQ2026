@@ -756,7 +756,7 @@ image: /images/nonlocal_mode_corr.svg
 slide_info: false
 ---
 
-## ==**Why two-site entanglement?**==
+## **Two-site entanglement**
 
 To explore **nonlocal entanglement**, we start from its simplest building block: the entanglement between **two sites** of the lattice (neighboring or not)
 
