@@ -1341,7 +1341,7 @@ title: Take-home
 - **Accessible entanglement has a thermal death** (above $T^*$ for spin singlets), as quantum magic. Nongaussianity survives at all $T$.
 
 <div class="flex justify-around mt-8">
-  <div class="text-center text-sm"><QRCode value="https://doi.org/10.1103/PhysRevB.113.155158" :size="90" render-as='svg'/> Local correlations</div>
+  <div class="text-center text-sm"><QRCode value="https://doi.org/10.1103/cqfh-mbwk" :size="90" render-as='svg'/> Local correlations</div>
   <div class="text-center text-sm"><QRCode value="https://arxiv.org/abs/2605.18494" :size="90" render-as='svg'/> Quantum magic</div>
   <div class="text-center text-sm"><QRCode value="https://doi.org/10.1103/PhysRevB.109.115104" :size="90" render-as='svg'/>
   MIT in CDMFT</div>
