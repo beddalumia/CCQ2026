@@ -172,74 +172,6 @@ Real systems are naturally found in **mixed states**
 
 ---
 layout: default
-title: Nongaussianity
----
-
-<div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
-
-# &nbsp; Nongaussianity: the resource of correlated fermions
-</div>
-
-<div class="grid w-full h-fit grid-cols-12 grid-rows-1 mt-6 mb-auto gap-x-6">
-
-  <div class="grid-item col-span-6 ml-3.5"> 
-
-  Free fermions are described by **Gaussian states**    
-  -> Slater determinants and    
-  &nbsp;&nbsp;&nbsp;&nbsp; Hartree-Fock thermal states
-
-  <v-click>
-
-  Strongly correlated electrons are **far from free**
-
-  </v-click>
-
-  <v-click at="3">
-
-  -> an unbiased measure of    
-  &nbsp;&nbsp;&nbsp;&nbsp; **correlations between electrons**
-
-  </v-click>
-
-  </div>
-
-  <div class="grid-item col-span-6">
-
-  <v-click at="2">
-
-  **Nonfreeness:** distance from the closest free state<sup>1</sup>
-  $$
-  \begin{aligned}
-  \mathcal{N}(\rho) &= \min_{\rho_\mathrm{free}} S(\rho\,\|\,\rho_\mathrm{free}) \\
-  &= S(\gamma_\rho) + S(\mathbb{1}-\gamma_\rho) - S(\rho)
-  \end{aligned}
-  $$
-  <div class="text-center">
-
-  $\gamma_\rho$: one-body density matrix
-
-  </div>
-
-  </v-click>
-
-  </div>
-
-</div>
-
-<img src="/images/free_states_fock.svg" class="absolute left-0 right-0 mx-auto bottom-21" style="width: 690px" />
-
-<div class="absolute bottom-4 left-14">
-<kbd> <sup>1</sup> A. D. Gottlieb and N. J. Mauser, PRL <b>95</b>, 123003 (2005) </kbd><br/>
-<kbd> D. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd>
-</div>
-
-<!--
-Figure caption (Aliverti-Piuri et al., Faraday Discuss. 254, 76 (2024), Fig. 3):
-Illustration of the one-to-one relation between the set 𝔖 (light blue) of free states on the Fock space 𝓕 (gray) and the sets of 1RDMs ℰ¹_N for two different particle numbers N, N′. The red dots illustrate its extremal elements which are the Slater determinants. For fixed particle number N, the free states Γ corresponding to 1RDMs γ_Γ ∈ ℰ¹_N lie on a hyperplane with average particle number ⟨N̂⟩_Γ = N.
--->
-
----
-layout: default
 title: Open systems
 ---
 
@@ -567,6 +499,74 @@ title: Local nonfreeness
 <kbd v-click="2"> <sup>1</sup> G. Bellomia, A. Amaricci, and M. Capone, PRB <b>113</b>, 155158 (2026) </kbd><br/>
 <kbd v-click="3"> <sup>2</sup> E. Zavatti, G. Bellomia, and M. Capone, arXiv:2605.18494 (2026) </kbd>
 </div>
+
+---
+layout: default
+title: Nongaussianity
+---
+
+<div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
+
+# &nbsp; Nongaussianity: the resource of correlated fermions
+</div>
+
+<div class="grid w-full h-fit grid-cols-12 grid-rows-1 mt-6 mb-auto gap-x-6">
+
+  <div class="grid-item col-span-6 ml-3.5"> 
+
+  Free fermions are described by **Gaussian states**    
+  -> Slater determinants and    
+  &nbsp;&nbsp;&nbsp;&nbsp; Hartree-Fock thermal states
+
+  <v-click>
+
+  Strongly correlated electrons are **far from free**
+
+  </v-click>
+
+  <v-click at="3">
+
+  -> an unbiased measure of    
+  &nbsp;&nbsp;&nbsp;&nbsp; **correlations between electrons**
+
+  </v-click>
+
+  </div>
+
+  <div class="grid-item col-span-6">
+
+  <v-click at="2">
+
+  **Nonfreeness:** distance from the closest free state<sup>1</sup>
+  $$
+  \begin{aligned}
+  \mathcal{N}(\rho) &= \min_{\rho_\mathrm{free}} S(\rho\,\|\,\rho_\mathrm{free}) \\
+  &= S(\gamma_\rho) + S(\mathbb{1}-\gamma_\rho) - S(\rho)
+  \end{aligned}
+  $$
+  <div class="text-center">
+
+  $\gamma_\rho$: one-body density matrix
+
+  </div>
+
+  </v-click>
+
+  </div>
+
+</div>
+
+<img src="/images/free_states_fock.svg" class="absolute left-0 right-0 mx-auto bottom-21" style="width: 690px" />
+
+<div class="absolute bottom-4 left-14">
+<kbd> <sup>1</sup> A. D. Gottlieb and N. J. Mauser, PRL <b>95</b>, 123003 (2005) </kbd><br/>
+<kbd> D. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd>
+</div>
+
+<!--
+Figure caption (Aliverti-Piuri et al., Faraday Discuss. 254, 76 (2024), Fig. 3):
+Illustration of the one-to-one relation between the set 𝔖 (light blue) of free states on the Fock space 𝓕 (gray) and the sets of 1RDMs ℰ¹_N for two different particle numbers N, N′. The red dots illustrate its extremal elements which are the Slater determinants. For fixed particle number N, the free states Γ corresponding to 1RDMs γ_Γ ∈ ℰ¹_N lie on a hyperplane with average particle number ⟨N̂⟩_Γ = N.
+-->
 
 ---
 layout: default
