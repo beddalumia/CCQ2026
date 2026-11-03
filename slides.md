@@ -952,13 +952,13 @@ title: SSR I
 
 ---
 layout: default
-title: Fermionic Negativity
+title: Fermionic phases from local parity
 ---
 
 
 <div class="neversink-fuchsia-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Quantifying entanglement via partial transposing
+# &nbsp; Fermionic phases from local parity
 </div>
 
 <br />
@@ -1013,7 +1013,7 @@ $$ -->
 
 ---
 layout: default
-title: SSR-PPT is bosonic
+title: P-SSR amplitudes have trivial phases
 transition: slide-up
 ---
 
@@ -1021,7 +1021,7 @@ transition: slide-up
 <div class="neversink-fuchsia-light-scheme ns-c-bind-scheme"> 
 
 
-# &nbsp; Quantifying entanglement via partial transposing 
+# &nbsp; P-SSR amplitudes have trivial phases
 </div>
 
 <div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
