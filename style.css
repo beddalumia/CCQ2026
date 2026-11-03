@@ -1,0 +1,5 @@
+/* stacked figures swapped with v-click: hide the inactive layers completely
+   (the theme shows hidden clicks at opacity 0.3, which would overlap here) */
+.img-stack .slidev-vclick-hidden {
+  opacity: 0 !important;
+}
