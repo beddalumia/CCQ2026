@@ -1570,47 +1570,6 @@ transition: slide-up
 
 ---
 layout: full
-color: white
-title: CDMFT
-transition: slide-left
----
-
-<div class="neversink-rose-scheme ns-c-bind-scheme"> 
-
-# &nbsp; Backup: CDMFT/ED for the 2x2 plaquette
-
-</div>
-
-<div class="grid w-full h-fit grid-cols-3 grid-rows-2 mt-20 mb-auto">
-<div v-click=1 class="grid-item grid-col-span-1"><img src="/images/cdmft.svg" /></div>
-<div v-click=2 class="grid-item grid-col-span-1"><img src="/images/cdmft_bath.svg" /></div>
-<div v-click=3 class="grid-item grid-col-span-1"><img src="/images/cdmft_ed.svg" /></div>
-
-<div v-click=1 class="grid-item grid-col-span-1 text-center h-fit m-3">   
-<hr/>
-
-We tile the lattice in real space
-
-</div> 
-
-<div v-click=2 class="grid-item grid-col-span-1 text-center h-fit m-3">   
-<hr/>
-
-Then map to an impurity model
-
-</div>
-
-<div v-click=3 class="grid-item grid-col-span-1 text-center h-fit m-3">   
-<hr/>
-
-&nbsp; Finally we discretize the bath
-
-</div>
-
-</div>
-
----
-layout: full
 title: ASCI
 ---
 
