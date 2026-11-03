@@ -1,6 +1,7 @@
-# Slides for my invited talk at the CCQ (Flatiron Institute)
+## Slides for my invited talk at the CCQ (Flatiron Institute)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/2a72f05c-0ab8-4c2f-9007-72fb2fe71459/deploy-status)](https://app.netlify.com/projects/ccq2026bellomia/deploys)
 
-You can view the slides hosted at [netlify](no-link-for-now), or...
+You can view the slides hosted at [netlify](https://ccq2026bellomia.netlify.app/), or...
 
 To start the slide show locally:
 
@@ -12,9 +13,9 @@ Edit the [slides.md](./slides.md) to see the changes.
 
 Learn more about Slidev at the [documentation](https://sli.dev/).
 
-Abstract:
+----
 
-## Local and quasilocal quantum resources in Hubbard systems
+### Local and quasilocal quantum resources in Hubbard systems
 
 Assessing quantum resources is a crucial task for certifying the usefulness of a given platform for novel applications, such as quantum information processing, quantum sensing, quantum thermodynamics, etc.
 
