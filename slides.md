@@ -1444,7 +1444,7 @@ title: Take-home
 - **Local** density matrices of Hubbard systems are **pseudo-classical** (no discord, no magic), yet their **nongaussianity** is very sensitive to **nonlocal** quantum correlations.
 - Symmetry resolution splits the **two-site** entanglement into ${\color{#F59D13}\text{hopping}}$, ${\color{#FB2D45}\text{holon-doublon}}$ and ${\color{#3D81F6}\text{spin-singlet}}$ contributions. **The last two are operationally accessible.**
 - **Mott insulator and pseudogap**: nearest-neighbor **singlet entanglement dominates**. **Fermi liquid**: hopping dominates.
-- **Accessible entanglement has a thermal death** (above $T^*$ for spin singlets), as quantum magic. Nongaussianity survives at all $T$.
+- **Accessible entanglement has a thermal death** (around $T^*$ for spin singlets), as quantum magic. Nongaussianity survives at all $T$.
 
 <div class="flex justify-around mt-8">
   <div class="text-center text-sm"><QRCode value="https://doi.org/10.1103/cqfh-mbwk" :size="90" render-as='svg'/> Local correlations</div>
