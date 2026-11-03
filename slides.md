@@ -486,7 +486,38 @@ title: Local nonfreeness
 
 <div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
 
-  <div class="grid-item grid-col-span-2 ml-3.5">
+  <div class="grid-item grid-col-span-2 ml-3.5"> 
+
+  Local $\rho_i$ is **classically correlated** in the natural basis
+
+  <v-click>
+
+  Classical correlations: **mutual information** between ↑ and ↓
+  $$
+  I(\uparrow{:}\downarrow) = s_{i\uparrow} + s_{i\downarrow} - s_i
+  $$
+
+  </v-click>
+
+  <v-click>
+
+  -> it coincides with the **local nonfreeness**<sup>1</sup>    
+  &nbsp;&nbsp;&nbsp;&nbsp; $I(\uparrow{:}\downarrow) \equiv \mathcal{N}(\rho_i)$
+
+  </v-click>
+
+  <v-click>
+
+  <br />
+
+  $\rho_i$ is also a classical mixture of stabilizer states:    
+  **no local quantum magic** either<sup>2</sup>
+
+  </v-click>
+
+  </div>
+
+  <div class="grid-item grid-col-span-2 ml-7">
 
   <div v-click="2">
 
@@ -527,37 +558,6 @@ title: Local nonfreeness
   </div>
 
   </div>
-
-  </div>
-
-  <div class="grid-item grid-col-span-2 ml-7"> 
-
-  Local $\rho_i$ is **classically correlated** in the natural basis
-
-  <v-click>
-
-  Classical correlations: **mutual information** between ↑ and ↓
-  $$
-  I(\uparrow{:}\downarrow) = s_{i\uparrow} + s_{i\downarrow} - s_i
-  $$
-
-  </v-click>
-
-  <v-click>
-
-  -> it coincides with the **local nonfreeness**<sup>1</sup>    
-  &nbsp;&nbsp;&nbsp;&nbsp; $I(\uparrow{:}\downarrow) \equiv \mathcal{N}(\rho_i)$
-
-  </v-click>
-
-  <v-click>
-
-  <br />
-
-  $\rho_i$ is also a classical mixture of stabilizer states:    
-  **no local quantum magic** either<sup>2</sup>
-
-  </v-click>
 
   </div>
 
