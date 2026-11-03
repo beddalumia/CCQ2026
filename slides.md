@@ -39,8 +39,11 @@ slide_info: false
 
 <br />
 
-Assessing **quantum resources** is crucial to certify the usefulness of a platform for **novel applications**    
-<kbd> quantum information processing, quantum sensing, quantum thermodynamics, ... </kbd>
+Assessing **quantum resources** is crucial to certify a platform for
+
+- quantum information processing
+- quantum sensing
+- quantum thermodynamics, ...
 
 <v-click>
 
@@ -66,20 +69,25 @@ Our community's **bet** on the third quantum revolution:
 </div>
 
 <div class="col-span-2 flex justify-center items-start">
-<img src="/images/armitage_quanta.jpg" class="h-100 w-auto" />
+<img src="/images/armitage_quanta.jpg" class="h-108 w-auto" />
 </div>
 
 </div>
 
 ---
 layout: default
-title: A huge family of quantum resources
+title: Many such resources out there
 slide_info: false
 ---
 
-<div class="flex flex-col h-full justify-center items-center">
+# Many such resources out there...
+
+<div class="flex justify-center mt-8">
 <img src="/images/resources.svg" class="w-full" />
-<kbd class="mt-8"> Adapted from P. Sierant, P. Stornati, and X. Turkeshi, PRX Quantum <b>7</b>, 010302 (2026) </kbd>
+</div>
+
+<div class="absolute bottom-5 left-0 right-0 text-center">
+<kbd> Adapted from P. Sierant, P. Stornati, and X. Turkeshi, PRX Quantum <b>7</b>, 010302 (2026) </kbd>
 </div>
 
 ---
@@ -90,15 +98,15 @@ slide_info: false
 
 # Quantum resources of correlated fermions
 
-<div class="grid w-full grid-cols-5 gap-8 mt-6">
+<div class="grid w-full grid-cols-5 gap-8 mt-4">
 
 <div class="col-span-2 flex justify-center items-start">
 <img src="/images/resources_axes.svg" class="w-full" />
 </div>
 
-<div class="col-span-3 mt-4">
+<div class="col-span-3 mt-6">
 
-The family of quantum resources is **huge**
+There are **many** of them
 
 <v-click>
 
@@ -120,7 +128,8 @@ For **strongly correlated fermions** we focus on two of them:
 <br />
 
 ... and we just started looking at **quantum magic**    
-<kbd> very hard for mixed states: only the Hubbard dimer so far </kbd>
+&nbsp;&nbsp;&nbsp;&nbsp; -> very hard for mixed states,    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; only the Hubbard dimer so far
 
 </v-click>
 
@@ -129,20 +138,16 @@ For **strongly correlated fermions** we focus on two of them:
 </div>
 
 ---
-layout: default
+layout: image-left
 title: Pure versus mixed states
+image: /images/mps_peps_crop.svg
+backgroundSize: contain
 slide_info: false
 ---
 
-# Quantum resources of mixed states
+# Pure vs mixed states
 
-<div class="grid w-full grid-cols-5 gap-8 mt-2">
-
-<div class="col-span-2 flex justify-center items-start">
-<img src="/images/mps_peps.svg" class="h-100 w-auto" />
-</div>
-
-<div class="col-span-3 mt-6">
+<br />
 
 A wealth of results for **pure states** and low-dimensional systems    
 &nbsp;&nbsp;&nbsp;&nbsp; -> tensor network techniques
@@ -152,7 +157,8 @@ A wealth of results for **pure states** and low-dimensional systems
 <br />
 
 Real systems are naturally found in **mixed states**    
-&nbsp;&nbsp;&nbsp;&nbsp; -> even the most basic questions can become intractable
+&nbsp;&nbsp;&nbsp;&nbsp; -> even the most basic questions    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; can become intractable
 
 </v-click>
 
@@ -164,10 +170,6 @@ Real systems are naturally found in **mixed states**
 
 </v-click>
 
-</div>
-
-</div>
-
 ---
 layout: default
 title: Nongaussianity
@@ -178,12 +180,13 @@ title: Nongaussianity
 # &nbsp; Nongaussianity: the resource of correlated fermions
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-8 mb-auto">
 
   <div class="grid-item grid-col-span-2 ml-3.5"> 
 
   Free fermions are described by **Gaussian states**    
-  -> Slater determinants and Hartree-Fock thermal states
+  -> Slater determinants and    
+  &nbsp;&nbsp;&nbsp;&nbsp; Hartree-Fock thermal states
 
   <v-click>
 
@@ -206,19 +209,22 @@ title: Nongaussianity
 
   <v-click>
 
-  -> an unbiased measure of **correlations between electrons**
+  -> an unbiased measure of    
+  &nbsp;&nbsp;&nbsp;&nbsp; **correlations between electrons**
 
   </v-click>
 
   </div>
 
-  <div class="grid-item grid-col-span-2 ml-7 mt-4">
+  <div class="grid-item grid-col-span-2 ml-7 mt-6">
   <img src="/images/free_states_fock.png" class="w-full" />
-  <br />
-  <kbd> A. D. Gottlieb and N. J. Mauser, PRL <b>95</b>, 123003 (2005) </kbd>     
-  <kbd> L. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd>
   </div>
 
+</div>
+
+<div class="absolute bottom-4 left-14">
+<kbd> A. D. Gottlieb and N. J. Mauser, PRL <b>95</b>, 123003 (2005) </kbd><br/>
+<kbd> L. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd>
 </div>
 
 ---
@@ -231,9 +237,9 @@ title: Open systems
 # &nbsp; Quantum embedding amounts to focus on open systems
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
 
-  <div class="grid-item grid-col-span-2 h-91"><img src="/images/open_system.png" class="h-full w-auto ml-3.5" /></div>
+  <div class="grid-item grid-col-span-2 h-100"><img src="/images/open_system.png" class="h-full w-auto ml-3.5" /></div>
 
   <div class="grid-item grid-col-span-2 ml-7"> 
 
@@ -253,7 +259,10 @@ title: Open systems
 
   <br />
 
-  -> an _effective local description_ of **classical correlations**, accounting for quantum correlations with the environment
+  -> an _effective local description_    
+  &nbsp;&nbsp;&nbsp;&nbsp; of **classical correlations**,    
+  &nbsp;&nbsp;&nbsp;&nbsp; accounting for quantum correlations    
+  &nbsp;&nbsp;&nbsp;&nbsp; with the environment
 
   </v-click>
 
@@ -271,13 +280,13 @@ title: Diagonal local density matrix
 # &nbsp; Hubbard-like models: diagonal local density matrix
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-8 mb-auto">
 
   <div class="grid-item grid-col-span-2 ml-3.5"> 
 
   The SU(2)⊗U(1) symmetry of the Hubbard interaction: **charge and magnetization** are conserved on the whole lattice
 
-  <img src="/images/hubbard_lattice.png" class="w-full mt-4" />
+  <img src="/images/hubbard_lattice.svg" class="w-full mt-8" />
 
   </div>
 
@@ -306,10 +315,12 @@ title: Diagonal local density matrix
 
   </v-click>
 
-  <kbd v-click="1"> <sup>1</sup> C. Walsh et al., PRX Quantum <b>1</b>, 020310 (2020) </kbd>
-
   </div>
 
+</div>
+
+<div class="absolute bottom-4 left-14" v-click="1">
+<kbd> <sup>1</sup> C. Walsh et al., PRX Quantum <b>1</b>, 020310 (2020) </kbd>
 </div>
 
 ---
@@ -323,9 +334,9 @@ transition: none
 # &nbsp; Quantum and classical correlations
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+<div class="grid w-full h-fit grid-cols-5 grid-rows-1 mt-8 mb-auto">
 
-  <div class="grid-item grid-col-span-2 ml-3.5"> 
+  <div class="grid-item col-span-2 ml-3.5"> 
 
   A (pseudo-)distance between states: the **quantum relative entropy**
   $$
@@ -340,20 +351,18 @@ transition: none
 
   <v-clicks>
 
-  1. **uncorrelated** states -> $T_\rho$: mutual information
-  2. **separable** states -> $E_\rho$: entanglement
-  3. **pseudo-classical** states -> $Q_\rho$: quantum discord
+  1. **uncorrelated** states -> $T_\rho$    
+     mutual information
+  2. **separable** states -> $E_\rho$    
+     entanglement
+  3. **pseudo-classical** states -> $Q_\rho$    
+     quantum discord
 
   </v-clicks>
 
-  <br />
-
-  <kbd> V. Vedral, Rev. Mod. Phys. <b>74</b>, 197 (2002) </kbd>    
-  <kbd> L. Ding et al., Quantum Sci. Technol. <b>8</b>, 015015 (2023) </kbd>
-
   </div>
 
-  <div class="grid-item grid-col-span-2 ml-7 relative h-80 img-stack">
+  <div class="grid-item col-span-3 ml-6 relative h-90 img-stack">
   <img src="/images/fock_geometry_0.svg" class="absolute top-0 left-0 w-full" v-click.hide="2" />
   <img src="/images/fock_geometry_1.svg" class="absolute top-0 left-0 w-full" v-click="[2, 3]" />
   <img src="/images/fock_geometry_2.svg" class="absolute top-0 left-0 w-full" v-click="[3, 4]" />
@@ -362,9 +371,16 @@ transition: none
 
 </div>
 
+<div class="absolute bottom-4 left-14">
+<kbd> V. Vedral, Rev. Mod. Phys. <b>74</b>, 197 (2002) </kbd><br/>
+<kbd> L. Ding et al., Quantum Sci. Technol. <b>8</b>, 015015 (2023) </kbd>
+</div>
+
 ---
-layout: default
+layout: image-right
 title: Quantum and classical correlations 2
+image: /images/fock_geometry_zoom.svg
+slide_info: false
 ---
 
 <div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
@@ -372,34 +388,25 @@ title: Quantum and classical correlations 2
 # &nbsp; Quantum and classical correlations
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+<br />
 
-  <div class="grid-item grid-col-span-2 ml-3.5"> 
+**Classical correlations** $C_\rho$: distance from the closest pseudo-classical state to the closest uncorrelated state
 
-  <br />
+<v-click>
 
-  **Classical correlations** $C_\rho$: distance from the closest pseudo-classical state to the closest uncorrelated state
+$$
+T_\rho \;\geq\; Q_\rho + C_\rho
+$$
 
-  <v-click>
+&nbsp;&nbsp;&nbsp;&nbsp; mutual information $\geq$    
+&nbsp;&nbsp;&nbsp;&nbsp; quantum discord + classical correlations
 
-  $$
-  T_\rho \;\geq\; Q_\rho + C_\rho
-  $$
+</v-click>
 
-  &nbsp;&nbsp;&nbsp;&nbsp; mutual information $\geq$ quantum discord + classical correlations
-
-  </v-click>
-
-  <br />
-
-  <kbd> Phys. Rev. Lett. <b>84</b>, 2263 (2000) </kbd>    
-  <kbd> Phys. Rev. Lett. <b>88</b>, 017901 (2001) </kbd>    
-  <kbd> J. Phys. A: Math. Gen. <b>34</b>, 6899 (2001) </kbd>
-
-  </div>
-
-  <div class="grid-item grid-col-span-2 h-91 ml-7"><img src="/images/fock_geometry_zoom.png" class="h-full w-auto" /></div>
-
+<div class="absolute bottom-4 left-14">
+<kbd> Phys. Rev. Lett. <b>84</b>, 2263 (2000) </kbd><br/>
+<kbd> Phys. Rev. Lett. <b>88</b>, 017901 (2001) </kbd><br/>
+<kbd> J. Phys. A: Math. Gen. <b>34</b>, 6899 (2001) </kbd>
 </div>
 
 ---
@@ -412,11 +419,13 @@ title: No local quantum correlations
 # &nbsp; No local quantum correlations between electrons
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
 
-  <div class="grid-item grid-col-span-2 h-91"><img src="/images/mode_vs_particle.png" class="h-full w-auto ml-3.5" /></div>
+  <div class="grid-item grid-col-span-2 h-100"><img src="/images/mode_vs_particle.svg" class="h-full w-auto ml-3.5" /></div>
 
   <div class="grid-item grid-col-span-2 ml-7"> 
+
+  <br />
 
   Natural bipartition: the local **↑ and ↓ spin-orbitals**    
   -> correlations between **particles**<sup>1</sup>
@@ -438,13 +447,13 @@ title: No local quantum correlations
 
   </v-clicks>
 
-  <br />
-
-  <kbd> <sup>1</sup> L. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd>    
-  <kbd v-click="2"> <sup>2</sup> H. Ollivier and W. H. Zurek, PRL <b>88</b>, 017901 (2001) </kbd>
-
   </div>
 
+</div>
+
+<div class="absolute bottom-4 left-14">
+<kbd> <sup>1</sup> L. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd><br/>
+<kbd v-click="2"> <sup>2</sup> H. Ollivier and W. H. Zurek, PRL <b>88</b>, 017901 (2001) </kbd>
 </div>
 
 ---
@@ -457,9 +466,23 @@ title: Local nonfreeness
 # &nbsp; Local classical correlations = local nonfreeness
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
 
-  <div class="grid-item grid-col-span-2 ml-3.5 relative h-80 img-stack">
+  <div class="grid-item grid-col-span-2 ml-3.5">
+
+  <div v-click="2">
+
+  $$
+  \mathcal{N}(\rho_i) = \underbrace{S({\color{#D8760E}\gamma_\rho}) + S({\color{#D848EE}\mathbb{1}-\gamma_\rho})}_{s_{i\uparrow}\,+\,s_{i\downarrow}} - \underbrace{S(\rho_i)}_{s_i}
+  $$
+
+  $$
+  {\color{#D8760E}\gamma_\rho} = \begin{pmatrix} {\color{#D8760E}\langle n_{i\uparrow}\rangle} & 0 \\ 0 & {\color{#D8760E}\langle n_{i\downarrow}\rangle} \end{pmatrix}
+  $$
+
+  </div>
+
+  <div class="relative h-44 img-stack">
 
   <div class="absolute top-0 left-0 w-full" v-click.hide="2">
 
@@ -473,7 +496,19 @@ title: Local nonfreeness
 
   </div>
 
-  <img src="/images/nonfreeness_equiv.png" class="absolute top-0 left-0 w-full" v-click="2" />
+  <div class="absolute top-0 left-0 w-full" v-click="2">
+
+  $$
+  \rho_{i\uparrow} = \mathrm{tr}_\downarrow \rho_i = \begin{pmatrix} {\color{#D8760E}\langle n_{i\uparrow}\rangle} & 0 \\ 0 & {\color{#D848EE}1-\langle n_{i\uparrow}\rangle} \end{pmatrix}
+  $$
+
+  $$
+  \rho_{i\downarrow} = \mathrm{tr}_\uparrow \rho_i = \begin{pmatrix} {\color{#D8760E}\langle n_{i\downarrow}\rangle} & 0 \\ 0 & {\color{#D848EE}1-\langle n_{i\downarrow}\rangle} \end{pmatrix}
+  $$
+
+  </div>
+
+  </div>
 
   </div>
 
@@ -499,16 +534,20 @@ title: Local nonfreeness
 
   <v-click>
 
+  <br />
+
   $\rho_i$ is also a classical mixture of stabilizer states:    
   **no local quantum magic** either<sup>2</sup>
 
   </v-click>
 
-  <kbd v-click="2"> <sup>1</sup> Bellomia, Amaricci, Capone, PRB <b>113</b>, 155158 (2026) </kbd>    
-  <kbd v-click="3"> <sup>2</sup> Zavatti, Bellomia, Capone, arXiv:2605.18494 </kbd>
-
   </div>
 
+</div>
+
+<div class="absolute bottom-4 left-14">
+<kbd v-click="2"> <sup>1</sup> G. Bellomia, A. Amaricci, and M. Capone, PRB <b>113</b>, 155158 (2026) </kbd><br/>
+<kbd v-click="3"> <sup>2</sup> E. Zavatti, G. Bellomia, and M. Capone, arXiv:2605.18494 (2026) </kbd>
 </div>
 
 ---
@@ -521,9 +560,9 @@ title: Zero temperature
 # &nbsp; Local classical correlations at zero temperature
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
 
-  <div class="grid-item grid-col-span-2 h-91"><img src="/images/open_system_env.png" class="h-full w-auto ml-3.5" /></div>
+  <div class="grid-item grid-col-span-2 h-100"><img src="/images/open_system_env.png" class="h-full w-auto ml-3.5" /></div>
 
   <div class="grid-item grid-col-span-2 ml-7"> 
 
@@ -542,7 +581,9 @@ title: Zero temperature
 
   <br />
 
-  -> local nonfreeness should be very **sensitive to nonlocal quantum fluctuations**
+  -> local nonfreeness should be    
+  &nbsp;&nbsp;&nbsp;&nbsp; very **sensitive to nonlocal**    
+  &nbsp;&nbsp;&nbsp;&nbsp; **quantum fluctuations**
 
   </v-click>
 
@@ -560,7 +601,7 @@ title: Neel state in infinite dimensions
 # &nbsp; Néel ground state in infinite dimensions
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
 
   <div class="grid-item grid-col-span-2 ml-3.5"> 
 
@@ -576,14 +617,14 @@ title: Neel state in infinite dimensions
 
   </v-clicks>
 
-  <br />
-
-  <kbd> DMFT data: A. Amaricci &nbsp;--&nbsp; RISB and gRISB data: A. M. Tagliente </kbd>
-
   </div>
 
-  <div class="grid-item grid-col-span-2 h-91 ml-7"><img src="/images/afm_bethe.svg" class="h-full w-auto" /></div>
+  <div class="grid-item grid-col-span-2 ml-7"><img src="/images/afm_bethe.svg" class="w-full h-auto" /></div>
 
+</div>
+
+<div class="absolute bottom-4 left-14">
+<kbd> DMFT data: A. Amaricci &nbsp;--&nbsp; RISB and gRISB data: A. M. Tagliente </kbd>
 </div>
 
 ---
@@ -596,7 +637,7 @@ title: Neel state on the square lattice
 # &nbsp; Néel ground state on the square lattice
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
 
   <div class="grid-item grid-col-span-2 ml-3.5"> 
 
@@ -606,7 +647,8 @@ title: Neel state on the square lattice
 
   <v-click>
 
-  &nbsp;&nbsp;&nbsp;&nbsp; -> compare with the **Heisenberg model** at $U \gg t$
+  &nbsp;&nbsp;&nbsp;&nbsp; -> compare with the **Heisenberg model**    
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; at $U \gg t$
 
   </v-click>
 
@@ -614,7 +656,7 @@ title: Neel state on the square lattice
 
   <br />
 
-  Local embedding **dramatically underestimates** the local correlations at large $U$ 😱
+  Local embedding **dramatically underestimates** the local correlations at large $U$ 😨
 
   </v-click>
 
@@ -622,18 +664,20 @@ title: Neel state on the square lattice
 
   <br />
 
-  -> Néel ordering introduces **long-range nonlocal entanglement**, which local embedding cannot model
+  -> Néel ordering introduces **long-range**    
+  &nbsp;&nbsp;&nbsp;&nbsp; **nonlocal entanglement**, which local    
+  &nbsp;&nbsp;&nbsp;&nbsp; embedding cannot model
 
   </v-click>
-
-  <br />
-
-  <kbd> G. Bellomia, A. Amaricci, and M. Capone, PRB <b>113</b>, 155158 (2026) </kbd>
 
   </div>
 
-  <div class="grid-item grid-col-span-2 h-91 ml-7"><img src="/images/afm_square_heisenberg.png" class="h-full w-auto" /></div>
+  <div class="grid-item grid-col-span-2 h-100 ml-7"><img src="/images/afm_square_heisenberg.svg" class="h-full w-auto" /></div>
 
+</div>
+
+<div class="absolute bottom-4 left-14">
+<kbd> G. Bellomia, A. Amaricci, and M. Capone, PRB <b>113</b>, 155158 (2026) </kbd>
 </div>
 
 ---
@@ -646,75 +690,74 @@ title: Neel transition on the honeycomb lattice
 # &nbsp; Néel transition on the honeycomb lattice
 </div>
 
-<div class="relative w-full mt-6 h-88 img-stack">
-<img src="/images/honeycomb_afqmc_1.png" class="absolute top-0 left-0 right-0 mx-auto h-full w-auto" v-click.hide="1" />
-<img src="/images/honeycomb_afqmc_2.png" class="absolute top-0 left-0 right-0 mx-auto h-full w-auto" v-click="[1, 2]" />
-<img src="/images/honeycomb_afqmc_3.png" class="absolute top-0 left-0 right-0 mx-auto h-full w-auto" v-click="2" />
+<div class="relative w-full mt-6 h-96 img-stack">
+<img src="/images/honeycomb_afqmc_1.svg" class="absolute top-0 left-0 right-0 mx-auto h-full w-auto" v-click.hide="1" />
+<img src="/images/honeycomb_afqmc_2.svg" class="absolute top-0 left-0 right-0 mx-auto h-full w-auto" v-click="[1, 2]" />
+<img src="/images/honeycomb_afqmc_3.svg" class="absolute top-0 left-0 right-0 mx-auto h-full w-auto" v-click="2" />
 </div>
 
-<div class="text-center">
-<kbd> AFQMC data courtesy of M. Raczkowski and F. Assaad &nbsp;--&nbsp; G. Bellomia, A. Amaricci, and M. Capone, PRB <b>113</b>, 155158 (2026) </kbd>
+<div class="absolute bottom-5 left-0 right-0 text-center">
+<kbd> AFQMC data courtesy of M. Raczkowski and F. Assaad &nbsp;--&nbsp; PRB <b>113</b>, 155158 (2026) </kbd>
 </div>
 
 ---
-layout: default
+layout: image-left
 title: Paramagnetic Mott transition
+image: /images/pm_mit_square.png
+backgroundSize: contain
 ---
 
 <div class="neversink-emerald-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Paramagnetic Mott transition on the square lattice
+# &nbsp; Paramagnetic Mott transition
 </div>
-
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
-
-  <div class="grid-item grid-col-span-2 h-91"><img src="/images/pm_mit_square.png" class="h-full w-auto ml-3.5" /></div>
-
-  <div class="grid-item grid-col-span-2 ml-7"> 
-
-  <br />
-
-  Inhibiting the Néel order: interaction-driven **Mott transition** ($Z \to 0$)
-
-  <v-click>
-
-  <br />
-
-  $I(\uparrow{:}\downarrow)$ grows with $U$, approaching **1 bit**    
-  &nbsp;&nbsp;&nbsp;&nbsp; -> the maximum for a pseudo-classical pair of qubits
-
-  </v-click>
-
-  <v-click>
-
-  <br />
-
-  The **paramagnetic Mott insulator** is **maximally correlated**    
-  &nbsp;&nbsp;&nbsp;&nbsp; -> no correlation is lost by local embedding
-
-  </v-click>
-
-  <kbd> gRISB &nbsp;--&nbsp; PRB <b>113</b>, 155158 (2026) </kbd>
-
-  </div>
-
-</div>
-
----
-layout: default
-title: Why two-site entanglement
-slide_info: false
----
-
-# Why two-site entanglement?
-
-<div class="grid w-full grid-cols-5 gap-8 mt-2">
-
-<div class="col-span-3">
 
 <br />
 
-Entanglement between neighboring sites has **physically distinct sources**:
+Square lattice, inhibiting the Néel order:    
+interaction-driven **Mott transition** ($Z \to 0$)
+
+<v-click>
+
+<br />
+
+$I(\uparrow{:}\downarrow)$ grows with $U$, approaching **1 bit**    
+&nbsp;&nbsp;&nbsp;&nbsp; -> the maximum for a    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pseudo-classical pair of qubits
+
+</v-click>
+
+<v-click>
+
+<br />
+
+The **paramagnetic Mott insulator** is **maximally correlated**    
+&nbsp;&nbsp;&nbsp;&nbsp; -> no correlation is lost    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; by local embedding
+
+</v-click>
+
+<br />
+
+<kbd> gRISB &nbsp;--&nbsp; PRB <b>113</b>, 155158 (2026) </kbd>
+
+---
+layout: image-right
+title: Why two-site entanglement
+color: black
+image: /images/nonlocal_mode_corr.svg
+slide_info: false
+---
+
+## ==**Why two-site entanglement?**==
+
+To explore **nonlocal entanglement**, we start from its simplest building block: the entanglement between **two sites** of the lattice (neighboring or not)
+
+<v-click>
+
+For two sites, there are **physically distinct sources**:
+
+</v-click>
 
 <v-clicks>
 
@@ -726,53 +769,9 @@ Entanglement between neighboring sites has **physically distinct sources**:
 
 <v-click>
 
-<br />
-
 **How do they shape the phase diagram of the Hubbard model?**
 
 </v-click>
-
-</div>
-
-<div class="col-span-2 flex justify-center items-start">
-<img src="/images/nonlocal_mode_corr.svg" class="h-100 w-auto" />
-</div>
-
-</div>
-
----
-layout: default
-title: SSR I
----
-
-# Why to symmetry resolve?
-
-<br />
-
-<div class="neversink-pink-light-scheme ns-c-bind-scheme"> 
-&nbsp; Operationally accessible entanglement: parity superselection rule (P-SSR)
-</div>  
-  <v-clicks>
-
-  - **Fundamental rule** of quantum mechanics :   
-    -> No superpositions of states with different parity of the electron number<sup>1</sup>   
-  - It surely applies to full and reduced states of a fermionic system   
-    -> in practice it applies to any _local_ operation<sup>2</sup> (**operational access**)
-  - Even stronger (physical/formal) arguments for the local P-SSR:   
-    -> It is needed by the no-signaling theorem<sup>3</sup>    
-    -> It is required for mathematical consistency<sup>4</sup>    
-    -> It ensures a thermal death<sup>5</sup> (high-$T$ states should not be complex)<sup>6</sup>  
-
-  </v-clicks>
-   
-
-
-<kbd v-click="1"> <sup>1</sup> Wick _et al._, *The Intrinsic Parity of Elementary Particles*, Physical Review **88**, 101 (1952) </kbd>  
-<kbd v-click="2"> <sup>2</sup> Ding _et al._, _Physical entanglement between localized orbitals_, Quantum Sci. and Tech. **9**, 015005 (2023) </kbd>  
-<kbd v-click="3"> <sup>3</sup> Friis, _Reasonable fermionic quantum information theories require relativity_, New J. Phys. **18**, 033014 (2016) </kbd>  
-<kbd v-click="3"> <sup>4</sup> Szalay _et al._, _Fermionic systems for quantum information people_, J. Phys. A: Math. Theor. **54**, 393001 (2021) </kbd>  
-<kbd v-click="3"> <sup>5</sup> Bellomia _et al._, _Impact of superselection rules on fermionic thermal entanglement_, in preparation </kbd>    
-<kbd v-click="3"> <sup>6</sup> Bakshi _et al._, _High-temperature Gibbs states are unentangled and efficiently preparable_, arXiv:2403.16850  </kbd>
 
 ---
 layout: default
@@ -916,6 +915,40 @@ $$\rho^{\color{#D848EE}T\!_{_{_\mathrm{B}}}} = \begin{pmatrix} A_{11}^{\color{#D
   </div>
 
 </div>
+
+---
+layout: default
+title: SSR I
+---
+
+# Operational accessibility: fermionic superselection rules
+
+<br />
+
+<div class="neversink-pink-light-scheme ns-c-bind-scheme"> 
+&nbsp; Operationally accessible entanglement: parity superselection rule (P-SSR)
+</div>  
+  <v-clicks>
+
+  - **Fundamental rule** of quantum mechanics :   
+    -> No superpositions of states with different parity of the electron number<sup>1</sup>   
+  - It surely applies to full and reduced states of a fermionic system   
+    -> in practice it applies to any _local_ operation<sup>2</sup> (**operational access**)
+  - Even stronger (physical/formal) arguments for the local P-SSR:   
+    -> It is needed by the no-signaling theorem<sup>3</sup>    
+    -> It is required for mathematical consistency<sup>4</sup>    
+    -> It ensures a thermal death<sup>5</sup> (high-$T$ states should not be complex)<sup>6</sup>  
+
+  </v-clicks>
+   
+
+
+<kbd v-click="1"> <sup>1</sup> Wick _et al._, *The Intrinsic Parity of Elementary Particles*, Physical Review **88**, 101 (1952) </kbd>  
+<kbd v-click="2"> <sup>2</sup> Ding _et al._, _Physical entanglement between localized orbitals_, Quantum Sci. and Tech. **9**, 015005 (2023) </kbd>  
+<kbd v-click="3"> <sup>3</sup> Friis, _Reasonable fermionic quantum information theories require relativity_, New J. Phys. **18**, 033014 (2016) </kbd>  
+<kbd v-click="3"> <sup>4</sup> Szalay _et al._, _Fermionic systems for quantum information people_, J. Phys. A: Math. Theor. **54**, 393001 (2021) </kbd>  
+<kbd v-click="3"> <sup>5</sup> Bellomia _et al._, _Impact of superselection rules on fermionic thermal entanglement_, in preparation </kbd>    
+<kbd v-click="3"> <sup>6</sup> Bakshi _et al._, _High-temperature Gibbs states are unentangled and efficiently preparable_, arXiv:2403.16850  </kbd>
 
 ---
 layout: default
@@ -1260,63 +1293,33 @@ title: Thermal death of accessible entanglement
 # &nbsp; Thermal death of accessible entanglement
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
-
-  <div class="grid-item grid-col-span-2 ml-3.5 mt-6"><img src="/images/Thermal_Death_Teaser.svg" class="w-full" /></div>
-
-  <div class="grid-item grid-col-span-2 ml-7"> 
-
-  <br />
-
-  Spin-singlet entanglement dies above $T^*$
-
-  <v-click>
-
-  <br />
-
-  Is this a general feature of **accessible** entanglement?
-
-  </v-click>
-
-  <v-clicks>
-
-  - fermionic entanglement, with all charge fluctuations, is robust at **all temperatures**
-  - restricted to **local operations** (superselection rules), it has a **sudden thermal death**
-
-  </v-clicks>
-
-  </div>
-
+<div class="flex justify-center mt-6">
+<img src="/images/Thermal_Death_Teaser.svg" class="h-100 w-auto" />
 </div>
+
+<!--
+Spin-singlet entanglement dies above T*: is this a general feature of accessible entanglement?
+
+- fermionic entanglement, with all charge fluctuations, is robust at all temperatures
+- restricted to local operations (superselection rules), it has a sudden thermal death
+-->
 
 ---
 layout: default
-title: Hubbard dimer thermal death
+title: Hubbard dimer at finite temperature
 ---
 
 <div class="neversink-sky-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Hubbard dimer: thermal death of entanglement and magic
+# &nbsp; Hubbard dimer: quantum resources at finite temperature
 </div>
 
-<div class="flex justify-center mt-6">
-<img src="/images/wip.svg" class="h-88 w-auto" />
+<div class="flex justify-center mt-10">
+<img src="/images/dimer_resources_NG.svg" class="w-full" />
 </div>
 
+<div class="absolute bottom-5 left-0 right-0 text-center">
 <kbd> E. Zavatti, G. Bellomia, and M. Capone, arXiv:2605.18494 (2026) </kbd>
-
----
-layout: default
-title: Hubbard dimer nongaussianity
----
-
-<div class="neversink-sky-light-scheme ns-c-bind-scheme"> 
-
-# &nbsp; Hubbard dimer: nongaussianity never dies
-</div>
-
-<div class="flex justify-center mt-6">
-<img src="/images/wip.svg" class="h-88 w-auto" />
 </div>
 
 ---
@@ -1391,6 +1394,24 @@ SU(2) and SU(4) Mott transitions both destroy the quasiparticles ($Z \to 0$), wi
 &nbsp;&nbsp;&nbsp;&nbsp; -> ==**Mottness $\neq$ strong correlation**== &nbsp;&nbsp; <kbd> E. Zavatti, G. Bellomia et al., arXiv:2512.03689 (2025) </kbd>
 
 </v-click>
+
+---
+layout: default
+title: Backup quantum nongaussianity
+---
+
+<div class="neversink-sky-light-scheme ns-c-bind-scheme"> 
+
+# &nbsp; Backup: Hubbard dimer, quantum nongaussianity
+</div>
+
+<div class="flex justify-center mt-10">
+<img src="/images/dimer_resources_QNG.svg" class="w-full" />
+</div>
+
+<div class="absolute bottom-5 left-0 right-0 text-center">
+<kbd> E. Zavatti, G. Bellomia, and M. Capone, arXiv:2605.18494 (2026) </kbd>
+</div>
 
 ---
 layout: default
