@@ -172,89 +172,53 @@ Real systems are naturally found in **mixed states**
 
 ---
 layout: default
-title: Open systems
+title: Nongaussianity
 ---
 
 <div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Quantum embedding amounts to focus on open systems
+# &nbsp; Nongaussianity: the resource of correlated fermions
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
+<div class="grid w-full h-fit grid-cols-12 grid-rows-1 mt-6 mb-auto gap-x-6">
 
-  <div class="grid-item grid-col-span-2 h-100"><img src="/images/open_system.svg" class="h-full w-auto ml-3.5" /></div>
+  <div class="grid-item col-span-6 ml-3.5"> 
 
-  <div class="grid-item grid-col-span-2 ml-7"> 
-
-  <br />
-
-  Take a nondegenerate system at **zero temperature** (it is fully quantum)
+  Free fermions are described by **Gaussian states**    
+  -> Slater determinants and    
+  &nbsp;&nbsp;&nbsp;&nbsp; Hartree-Fock thermal states
 
   <v-click>
 
-  <br />
-
-  An embedded local orbital is an **open** quantum system, described by a **mixed** reduced density matrix
+  Strongly correlated electrons are **far from free**
 
   </v-click>
 
-  <v-click>
+  <v-click at="3">
 
-  <br />
-
-  -> an _effective local description_    
-  &nbsp;&nbsp;&nbsp;&nbsp; of **classical correlations**,    
-  &nbsp;&nbsp;&nbsp;&nbsp; accounting for quantum correlations    
-  &nbsp;&nbsp;&nbsp;&nbsp; with the environment
+  -> an unbiased measure of    
+  &nbsp;&nbsp;&nbsp;&nbsp; **correlations between electrons**
 
   </v-click>
 
   </div>
 
-</div>
+  <div class="grid-item col-span-6">
 
----
-layout: default
-title: Diagonal local density matrix
----
+  <v-click at="2">
 
-<div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
-
-# &nbsp; Hubbard-like models: diagonal local density matrix
-</div>
-
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-8 mb-auto">
-
-  <div class="grid-item grid-col-span-2 ml-3.5"> 
-
-  The SU(2)⊗U(1) symmetry of the Hubbard interaction: **charge and magnetization** are conserved on the whole lattice
-
-  <img src="/images/hubbard_lattice.svg" class="w-full mt-8" />
-
-  </div>
-
-  <div class="grid-item grid-col-span-2 ml-7"> 
-
-  <v-click>
-
-  Additive quantities -> a **local symmetry** holds for the density matrix of a single orbital<sup>1</sup>
-
-  </v-click>
-
-  <v-click>
-
-  The local $\rho_i$ is **diagonal**, fixed by simple quantities:
+  **Nonfreeness:** distance from the closest free state<sup>1</sup>
   $$
-  \small
-  \rho_i = \begin{pmatrix} \delta_i + \mathcal{D}_i & 0 & 0 & 0 \\ 0 & \langle n_{i\uparrow}\rangle - \mathcal{D}_i & 0 & 0 \\ 0 & 0 & \langle n_{i\downarrow}\rangle - \mathcal{D}_i & 0 \\ 0 & 0 & 0 & \mathcal{D}_i \end{pmatrix}
+  \begin{aligned}
+  \mathcal{N}(\rho) &= \min_{\rho_\mathrm{free}} S(\rho\,\|\,\rho_\mathrm{free}) \\
+  &= S(\gamma_\rho) + S(\mathbb{1}-\gamma_\rho) - S(\rho)
+  \end{aligned}
   $$
-  &nbsp;&nbsp;&nbsp;&nbsp; $\delta_i = 1-\langle n_i\rangle, \quad \mathcal{D}_i = \langle n_{i\uparrow}n_{i\downarrow}\rangle$
+  <div class="text-center">
 
-  </v-click>
+  $\gamma_\rho$: one-body density matrix
 
-  <v-click>
-
-  -> readily built within **DMFT**
+  </div>
 
   </v-click>
 
@@ -262,9 +226,17 @@ title: Diagonal local density matrix
 
 </div>
 
-<div class="absolute bottom-4 left-14" v-click="1">
-<kbd> <sup>1</sup> C. Walsh et al., PRX Quantum <b>1</b>, 020310 (2020) </kbd>
+<img src="/images/free_states_fock.svg" class="absolute left-0 right-0 mx-auto bottom-21" style="width: 690px" />
+
+<div class="absolute bottom-4 left-14">
+<kbd> <sup>1</sup> A. D. Gottlieb and N. J. Mauser, PRL <b>95</b>, 123003 (2005) </kbd><br/>
+<kbd> D. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd>
 </div>
+
+<!--
+Figure caption (Aliverti-Piuri et al., Faraday Discuss. 254, 76 (2024), Fig. 3):
+Illustration of the one-to-one relation between the set 𝔖 (light blue) of free states on the Fock space 𝓕 (gray) and the sets of 1RDMs ℰ¹_N for two different particle numbers N, N′. The red dots illustrate its extremal elements which are the Slater determinants. For fixed particle number N, the free states Γ corresponding to 1RDMs γ_Γ ∈ ℰ¹_N lie on a hyperplane with average particle number ⟨N̂⟩_Γ = N.
+-->
 
 ---
 layout: default
@@ -357,6 +329,436 @@ $$
 <kbd> Phys. Rev. Lett. <b>84</b>, 2263 (2000) </kbd><br/>
 <kbd> Phys. Rev. Lett. <b>88</b>, 017901 (2001) </kbd><br/>
 <kbd> J. Phys. A: Math. Gen. <b>34</b>, 6899 (2001) </kbd>
+</div>
+
+---
+layout: default
+title: Magic 1 stabilizer states
+---
+
+<div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
+
+# &nbsp; Quantum magic: stabilizer states
+</div>
+
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+
+  <div class="grid-item grid-col-span-2 ml-3.5"> 
+
+  **Pauli strings** on $N$ qubits
+  $$
+  P = \pm\, \sigma_1 \otimes \sigma_2 \otimes \dots \otimes \sigma_N, \quad \sigma_j \in \{I, X, Y, Z\}
+  $$
+
+  <v-click>
+
+  <br />
+
+  A **stabilizer state** is fixed by $N$ commuting Pauli strings, its *stabilizers*:
+  $$
+  g_k\,|\psi\rangle = |\psi\rangle, \qquad k = 1, \dots, N
+  $$
+
+  </v-click>
+
+  </div>
+
+  <div class="grid-item grid-col-span-2 ml-10 mt-2">
+
+  <v-click>
+
+  **Examples**
+
+  $|0\rangle$ &nbsp;&nbsp; -> &nbsp; stabilized by $Z$
+
+  $|+\rangle$ &nbsp;&nbsp; -> &nbsp; stabilized by $X$
+
+  $\dfrac{|00\rangle + |11\rangle}{\sqrt{2}}$ &nbsp;&nbsp; -> &nbsp; stabilized by $XX$ and $ZZ$
+
+  </v-click>
+
+  </div>
+
+</div>
+
+<div class="absolute bottom-4 left-14">
+<kbd> D. Gottesman, PhD thesis, Caltech (1997), arXiv:quant-ph/9705052 </kbd>
+</div>
+
+---
+layout: default
+title: Magic 2 Clifford operations
+---
+
+<div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
+
+# &nbsp; Quantum magic: Clifford operations
+</div>
+
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+
+  <div class="grid-item grid-col-span-2 ml-3.5"> 
+
+  **Clifford** unitaries map Pauli strings into Pauli strings
+  $$
+  U P\, U^\dagger = P'
+  $$
+
+  <v-click>
+
+  -> they map stabilizer states into stabilizer states    
+  &nbsp;&nbsp;&nbsp;&nbsp; (just relabel the stabilizers: $g_k \to U g_k U^\dagger$)
+
+  </v-click>
+
+  <v-click>
+
+  <br />
+
+  Generated by three gates: $H$, $S$, $\mathrm{CNOT}$
+
+  </v-click>
+
+  </div>
+
+  <div class="grid-item grid-col-span-2 ml-10 mt-2">
+
+  <v-click at="3">
+
+  $H$: &nbsp; $X \leftrightarrow Z$
+
+  $S$: &nbsp; $X \to Y$, &nbsp; $Z \to Z$
+
+  $\mathrm{CNOT}$: &nbsp; $XI \to XX$, &nbsp; $IZ \to ZZ$
+
+  </v-click>
+
+  <v-click>
+
+  <br />
+
+  Not Clifford: the $T$ gate
+  $$
+  T X T^\dagger = \tfrac{1}{\sqrt{2}}\,(X + Y)
+  $$
+
+  </v-click>
+
+  </div>
+
+</div>
+
+---
+layout: default
+title: Magic 3 tableau
+---
+
+<div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
+
+# &nbsp; Stabilizer states are classically cheap
+</div>
+
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+
+  <div class="grid-item grid-col-span-2 ml-3.5"> 
+
+  A generic $N$-qubit state: $2^N$ complex amplitudes
+
+  <v-click>
+
+  <br />
+
+  A stabilizer state: $N$ Pauli strings, $2N$ bits each    
+  -> the **stabilizer tableau**: $N \times 2N$ bits
+
+  </v-click>
+
+  <v-click>
+
+  <br />
+
+  Exponential -> **quadratic** memory cost
+
+  -> just as for **free fermions**:    
+  &nbsp;&nbsp;&nbsp;&nbsp; a Gaussian state is fixed by its    
+  &nbsp;&nbsp;&nbsp;&nbsp; $N \times N$ one-body density matrix $\gamma$
+
+  </v-click>
+
+  </div>
+
+  <div class="grid-item grid-col-span-2 ml-10 mt-6">
+
+  <v-click at="1">
+
+  $$
+  \frac{|00\rangle + |11\rangle}{\sqrt{2}}:
+  \quad
+  \begin{array}{c|cc|cc}
+  & x_1 & x_2 & z_1 & z_2 \\ \hline
+  XX & 1 & 1 & 0 & 0 \\
+  ZZ & 0 & 0 & 1 & 1
+  \end{array}
+  $$
+
+  </v-click>
+
+  </div>
+
+</div>
+
+<div class="absolute bottom-4 left-14">
+<kbd> S. Aaronson and D. Gottesman, PRA <b>70</b>, 052328 (2004) </kbd>
+</div>
+
+---
+layout: default
+title: Magic 4 Gottesman-Knill
+---
+
+<div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
+
+# &nbsp; Clifford circuits are classically cheap
+</div>
+
+<div class="ml-3.5 mt-10 w-4/5">
+
+A Clifford gate maps each stabilizer into another Pauli string    
+-> update the **tableau**, never the $2^N$ amplitudes
+
+<v-click>
+
+<br />
+
+Each $H$, $S$, $\mathrm{CNOT}$: $\mathcal{O}(N)$ bit operations on the tableau    
+Each Pauli measurement: $\mathcal{O}(N^2)$
+
+</v-click>
+
+<v-click>
+
+<br />
+
+-> **Gottesman–Knill theorem:** any Clifford circuit acting on stabilizer states is efficiently simulated on a classical computer
+
+</v-click>
+
+</div>
+
+<div class="absolute bottom-4 left-14">
+<kbd> D. Gottesman, arXiv:quant-ph/9807006 (1998) </kbd><br/>
+<kbd> S. Aaronson and D. Gottesman, PRA <b>70</b>, 052328 (2004) </kbd>
+</div>
+
+---
+layout: default
+title: Magic 5 error correction
+---
+
+<div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
+
+# &nbsp; Why it matters: error correction is tamed
+</div>
+
+<div class="ml-3.5 mt-10 w-4/5">
+
+**Stabilizer codes:** the logical qubits live in a stabilizer subspace    
+-> errors are detected by measuring the stabilizers (the *syndrome*)
+
+<v-click>
+
+<br />
+
+Clifford gates map **Pauli errors into Pauli errors**    
+-> errors propagate in a way that can be tracked classically
+
+</v-click>
+
+<v-click>
+
+<br />
+
+-> on stabilizer states and Clifford gates, **fault tolerance** is (comparatively) cheap
+
+</v-click>
+
+</div>
+
+<div class="absolute bottom-4 left-14">
+<kbd> D. Gottesman, PhD thesis, Caltech (1997), arXiv:quant-ph/9705052 </kbd>
+</div>
+
+---
+layout: default
+title: Magic 6 the price
+---
+
+<div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
+
+# &nbsp; The price: quantum magic
+</div>
+
+<div class="ml-3.5 mt-10 w-4/5">
+
+Stabilizer states + Clifford gates: classically simulable    
+-> **no quantum advantage**
+
+<v-click>
+
+<br />
+
+Universality needs a **non-Clifford** resource (e.g. the $T$ gate)    
+-> injected as **magic states**, made fault tolerant by costly *distillation*
+
+</v-click>
+
+<v-click>
+
+<br />
+
+-> **quantum magic** (nonstabilizerness): how far a state is from the stabilizer states
+
+</v-click>
+
+</div>
+
+<div class="absolute bottom-4 left-14">
+<kbd> S. Bravyi and A. Kitaev, PRA <b>71</b>, 022316 (2005) </kbd>
+</div>
+
+---
+layout: default
+title: Magic 7 stabilizer polytope
+---
+
+<div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
+
+# &nbsp; Quantum magic: distance from the stabilizer polytope
+</div>
+
+<div class="grid w-full h-fit grid-cols-5 grid-rows-1 mt-8 mb-auto">
+
+  <div class="grid-item col-span-2 ml-3.5"> 
+
+  Mixtures of stabilizer states form a **convex set**    
+  -> a **polytope**, whose vertices are the pure stabilizer states
+
+  <v-click>
+
+  <br />
+
+  As for **nonfreeness** and **entanglement**:    
+  magic is the **distance** of $\rho$ from this set
+
+  </v-click>
+
+  </div>
+
+  <div class="grid-item col-span-3 ml-6 relative h-90 img-stack">
+  <img src="/images/stabilizer_polytope.svg" class="absolute top-0 left-0 w-full" v-click.hide="1" />
+  <img src="/images/stabilizer_polytope_dist.svg" class="absolute top-0 left-0 w-full" v-click="1" />
+  </div>
+
+</div>
+
+<div class="absolute bottom-4 left-14">
+<kbd> V. Veitch et al., New J. Phys. <b>16</b>, 013009 (2014) </kbd>
+</div>
+
+---
+layout: default
+title: Open systems
+---
+
+<div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
+
+# &nbsp; Quantum embedding amounts to focus on open systems
+</div>
+
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
+
+  <div class="grid-item grid-col-span-2 h-100"><img src="/images/open_system.svg" class="h-full w-auto ml-3.5" /></div>
+
+  <div class="grid-item grid-col-span-2 ml-7"> 
+
+  <br />
+
+  Take a nondegenerate system at **zero temperature** (it is fully quantum)
+
+  <v-click>
+
+  <br />
+
+  An embedded local orbital is an **open** quantum system, described by a **mixed** reduced density matrix
+
+  </v-click>
+
+  <v-click>
+
+  <br />
+
+  -> an _effective local description_    
+  &nbsp;&nbsp;&nbsp;&nbsp; of **classical correlations**,    
+  &nbsp;&nbsp;&nbsp;&nbsp; accounting for quantum correlations    
+  &nbsp;&nbsp;&nbsp;&nbsp; with the environment
+
+  </v-click>
+
+  </div>
+
+</div>
+
+---
+layout: default
+title: Diagonal local density matrix
+---
+
+<div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
+
+# &nbsp; Hubbard-like models: diagonal local density matrix
+</div>
+
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-8 mb-auto">
+
+  <div class="grid-item grid-col-span-2 ml-3.5"> 
+
+  The SU(2)⊗U(1) symmetry of the Hubbard interaction: **charge and magnetization** are conserved on the whole lattice
+
+  <img src="/images/hubbard_lattice.svg" class="w-full mt-8" />
+
+  </div>
+
+  <div class="grid-item grid-col-span-2 ml-7"> 
+
+  <v-click>
+
+  Additive quantities -> a **local symmetry** holds for the density matrix of a single orbital<sup>1</sup>
+
+  </v-click>
+
+  <v-click>
+
+  The local $\rho_i$ is **diagonal**, fixed by simple quantities:
+  $$
+  \small
+  \rho_i = \begin{pmatrix} \delta_i + \mathcal{D}_i & 0 & 0 & 0 \\ 0 & \langle n_{i\uparrow}\rangle - \mathcal{D}_i & 0 & 0 \\ 0 & 0 & \langle n_{i\downarrow}\rangle - \mathcal{D}_i & 0 \\ 0 & 0 & 0 & \mathcal{D}_i \end{pmatrix}
+  $$
+  &nbsp;&nbsp;&nbsp;&nbsp; $\delta_i = 1-\langle n_i\rangle, \quad \mathcal{D}_i = \langle n_{i\uparrow}n_{i\downarrow}\rangle$
+
+  </v-click>
+
+  <v-click>
+
+  -> readily built within **DMFT**
+
+  </v-click>
+
+  </div>
+
+</div>
+
+<div class="absolute bottom-4 left-14" v-click="1">
+<kbd> <sup>1</sup> C. Walsh et al., PRX Quantum <b>1</b>, 020310 (2020) </kbd>
 </div>
 
 ---
@@ -499,74 +901,6 @@ title: Local nonfreeness
 <kbd v-click="2"> <sup>1</sup> G. Bellomia, A. Amaricci, and M. Capone, PRB <b>113</b>, 155158 (2026) </kbd><br/>
 <kbd v-click="3"> <sup>2</sup> E. Zavatti, G. Bellomia, and M. Capone, arXiv:2605.18494 (2026) </kbd>
 </div>
-
----
-layout: default
-title: Nongaussianity
----
-
-<div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
-
-# &nbsp; Nongaussianity: the resource of correlated fermions
-</div>
-
-<div class="grid w-full h-fit grid-cols-12 grid-rows-1 mt-6 mb-auto gap-x-6">
-
-  <div class="grid-item col-span-6 ml-3.5"> 
-
-  Free fermions are described by **Gaussian states**    
-  -> Slater determinants and    
-  &nbsp;&nbsp;&nbsp;&nbsp; Hartree-Fock thermal states
-
-  <v-click>
-
-  Strongly correlated electrons are **far from free**
-
-  </v-click>
-
-  <v-click at="3">
-
-  -> an unbiased measure of    
-  &nbsp;&nbsp;&nbsp;&nbsp; **correlations between electrons**
-
-  </v-click>
-
-  </div>
-
-  <div class="grid-item col-span-6">
-
-  <v-click at="2">
-
-  **Nonfreeness:** distance from the closest free state<sup>1</sup>
-  $$
-  \begin{aligned}
-  \mathcal{N}(\rho) &= \min_{\rho_\mathrm{free}} S(\rho\,\|\,\rho_\mathrm{free}) \\
-  &= S(\gamma_\rho) + S(\mathbb{1}-\gamma_\rho) - S(\rho)
-  \end{aligned}
-  $$
-  <div class="text-center">
-
-  $\gamma_\rho$: one-body density matrix
-
-  </div>
-
-  </v-click>
-
-  </div>
-
-</div>
-
-<img src="/images/free_states_fock.svg" class="absolute left-0 right-0 mx-auto bottom-21" style="width: 690px" />
-
-<div class="absolute bottom-4 left-14">
-<kbd> <sup>1</sup> A. D. Gottlieb and N. J. Mauser, PRL <b>95</b>, 123003 (2005) </kbd><br/>
-<kbd> D. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd>
-</div>
-
-<!--
-Figure caption (Aliverti-Piuri et al., Faraday Discuss. 254, 76 (2024), Fig. 3):
-Illustration of the one-to-one relation between the set 𝔖 (light blue) of free states on the Fock space 𝓕 (gray) and the sets of 1RDMs ℰ¹_N for two different particle numbers N, N′. The red dots illustrate its extremal elements which are the Slater determinants. For fixed particle number N, the free states Γ corresponding to 1RDMs γ_Γ ∈ ℰ¹_N lie on a hyperplane with average particle number ⟨N̂⟩_Γ = N.
--->
 
 ---
 layout: default
