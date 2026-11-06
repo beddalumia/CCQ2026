@@ -216,6 +216,21 @@ transition: none
   <img src="/images/fock_geometry_2.svg" class="absolute top-0 left-0 w-full" v-click="[3, 4]" />
   <img src="/images/fock_geometry_Q.svg" class="absolute top-0 left-0 w-full" v-click="[4, 5]" />
   <img src="/images/fock_geometry_3.svg" class="absolute top-0 left-0 w-full" v-click="5" />
+  <div v-click="[2, 3]" class="absolute left-0 w-full text-center text-2xl" style="top: 305px">
+
+  $\pi = \pi_\mathrm{A} \otimes \pi_\mathrm{B}$
+
+  </div>
+  <div v-click="[3, 4]" class="absolute left-0 w-full text-center text-2xl" style="top: 300px">
+
+  $\sigma = \sum_i p_i\, \sigma_\mathrm{A}^{(i)} \otimes \sigma_\mathrm{B}^{(i)}$
+
+  </div>
+  <div v-click="[4, 5]" class="absolute left-0 w-full text-center text-2xl" style="top: 300px">
+
+  $\chi = \sum_{a,b} p_{ab}\, |a\rangle\langle a| \otimes |b\rangle\langle b|$
+
+  </div>
   <div v-click="5" class="absolute left-0 w-full text-center text-3xl" style="top: 305px">
 
   $T_\rho \;\geq\; Q_\rho \;\geq\; E_\rho$
