@@ -517,6 +517,7 @@ transition: slide-up
 ---
 layout: default
 title: Diagonal local density matrix
+transition: slide-left
 ---
 
 <!-- <div class="neversink-yellow-light-scheme ns-c-bind-scheme"> 
@@ -588,21 +589,43 @@ layout: default
 title: No local quantum correlations
 ---
 
-<div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
+<div class="neversink-sky-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; No local quantum correlations between electrons
+# &nbsp; Local ↑:↓ correlations are fully classical!
 </div>
 
 <div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
 
-  <div class="grid-item grid-col-span-2 h-100"><img src="/images/mode_vs_particle.svg" class="h-full w-auto ml-3.5" /></div>
+  <div class="grid-item grid-col-span-2 ml-3.5"> 
+
+  Additive quantity: $N_\sigma = \sum_i n_{i\sigma}$
+
+  -> a **local symmetry** holds for single orbitals
+
+  $$ 
+  \rho = \mathrm{e}^{\mathrm{i}N_\sigma} \rho\,\, \mathrm{e}^{-\mathrm{i}N_\sigma} \\
+  \Downarrow \\[.5ex]
+  \rho_i \coloneqq \mathrm{Tr}_{j\neq i}\,\rho = \mathrm{e}^{\mathrm{i}n_{i\sigma}} \rho_i\,\, \mathrm{e}^{-\mathrm{i}n_{i\sigma}}
+  $$
+
+  <span style="display: block; height: 5px;"></span>
+
+  -> $\rho_i$ is **diagonal** and fixed by simple quantities<sup>1</sup>
+  $$
+  \small
+  \rho_i = \begin{pmatrix} \delta_i + \mathcal{D}_i & 0 & 0 & 0 \\ 0 & \langle n_{i\uparrow}\rangle - \mathcal{D}_i & 0 & 0 \\ 0 & 0 & \langle n_{i\downarrow}\rangle - \mathcal{D}_i & 0 \\ 0 & 0 & 0 & \mathcal{D}_i \end{pmatrix}
+  $$
+  &nbsp;&nbsp;&nbsp;&nbsp; $\delta_i = 1-\langle n_i\rangle, \quad \mathcal{D}_i = \langle n_{i\uparrow}n_{i\downarrow}\rangle$
+
+  <kbd> <sup>1</sup> C. Walsh et al., PRX Quantum <b>1</b>, 020310 (2020) </kbd><br/>
+  <kbd v-click="2"> <sup>2</sup> H. Ollivier and W. H. Zurek, PRL <b>88</b>, 017901 (2001) </kbd>
+
+  </div>
 
   <div class="grid-item grid-col-span-2 ml-7"> 
 
-  <br />
-
-  Natural bipartition: the local **↑ and ↓ spin-orbitals**    
-  -> correlations between **particles**<sup>1</sup>
+  Natural bipartition      
+  -> the local **↑ and ↓ spin-orbitals**    
 
   <v-click>
 
@@ -621,13 +644,16 @@ title: No local quantum correlations
 
   </v-clicks>
 
+  <span style="display: block; height: 0px;"></span>
+
+  <div v-click=1>
+
+  <img src="/images/fock_geometry_3.svg" class="h-40 w-auto mx-auto mt-2" />
+
   </div>
 
-</div>
+  </div>
 
-<div class="absolute bottom-4 left-14">
-<kbd> <sup>1</sup> D. Aliverti-Piuri et al., Faraday Discuss. <b>254</b>, 76 (2024) </kbd><br/>
-<kbd v-click="2"> <sup>2</sup> H. Ollivier and W. H. Zurek, PRL <b>88</b>, 017901 (2001) </kbd>
 </div>
 
 ---
