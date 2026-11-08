@@ -141,45 +141,6 @@ For **correlated fermions** the usual focus is on
 </div>
 
 ---
-layout: image-right
-title: Pure versus mixed states
-image: /images/mps_peps_crop.svg
-backgroundSize: contain
-slide_info: false
----
-
-# Pure vs mixed states
-
-<br />
-
-A wealth of results for **pure states** and/or **low-dimensional** systems 
-
-&nbsp;&nbsp;&nbsp;&nbsp; -> tensor networks are optimally applied
-
-
-<v-click>
-
-<br />
-
-Real systems are usually **mixed**    
-
-&nbsp;&nbsp;&nbsp;&nbsp; -> even the most basic questions    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; can become intractable for the      
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; whole system...
-
-</v-click>
-
-<v-click>
-
-<br />
-
-**Quantum embedding:**   
-Focus on **local and quasilocal open subsystems**, whose environment is    
-not explicitly addressed
-
-</v-click>
-
----
 layout: default
 title: Quantum and classical correlations 1
 transition: none
@@ -460,6 +421,45 @@ Stabilizer states are **classically cheap**:
 <kbd> S. Aaronson and D. Gottesman, PRA <b>70</b>, 052328 (2004) </kbd><br/>
 <kbd> B. M. Terhal, Rev. Mod. Phys. <b>87</b>, 307 (2015) </kbd>
 </div>
+
+---
+layout: image-right
+title: Pure versus mixed states
+image: /images/mps_peps_crop.svg
+backgroundSize: contain
+slide_info: false
+---
+
+# Pure vs mixed states
+
+<br />
+
+A wealth of results for **pure states** and/or **low-dimensional** systems 
+
+&nbsp;&nbsp;&nbsp;&nbsp; -> tensor networks are optimally applied
+
+
+<v-click>
+
+<br />
+
+Real systems are usually **mixed**    
+
+&nbsp;&nbsp;&nbsp;&nbsp; -> even the most basic questions    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; can become intractable for the      
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; whole system...
+
+</v-click>
+
+<v-click>
+
+<br />
+
+**Quantum embedding:**   
+Focus on **local and quasilocal open subsystems**, whose environment is    
+not explicitly addressed
+
+</v-click>
 
 ---
 layout: default
