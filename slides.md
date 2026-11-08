@@ -9,49 +9,46 @@ neversink_slug: "CCQ 2026"
 transition: slide-up
 ---
 
-### Local and quasilocal quantum resources in Hubbard systems
+## Local and quasilocal quantum resources in Hubbard systems
 
 **GABRIELE BELLOMIA**    
 Research assistant at the Technische Universität Wien --- _Institut für Festkörperphysik_     
-<kbd> >> with E. Zavatti, C. Mejuto-Zaera, A. Amaricci, M. Capone (local embedding, CDMFT, quantum magic) </kbd>    
-<kbd> >> with F. Bippus, T. Chalopin, [...], I. Bloch, K. Held (DΓA and cold atom experiment) </kbd>
-
-<br />
+<kbd> >> with E. Zavatti, S. Giuli, C. Mejuto-Zaera, A. Amaricci, M. Capone (ghost embedding, CDMFT) </kbd>    
+<kbd> >> with F. Bippus, T. Chalopin, [...], A. Georges, A. Kauch, I. Bloch, K. Held (DΓA & cold atoms) </kbd>
     
 <img src=/images/plaquette_cover.svg width=150 class="float-left ml-5 mt-9 mb-7">
 <img src=/images/SISSAlogo_dark.svg width=300 class="float-left ml-29 mt-9 mb-7">
 <img src=/images/TUWdark.svg width=150 class="float-right mr-0 ml-7 mt-8">
 
 :: note ::  
-**CCQ DMFT & Quantum Embedding meeting** -- Flatiron Institute, New York, November 9, 2026
+**DMFT & Quantum Embedding meeting** -- CCQ, Flatiron Institute, New York, November 9, 2026
 
 ---
 layout: default
-title: Why quantum resources
+title: Quantum resources
 slide_info: false
 ---
 
-# Why quantum resources?
+# Quantum resources 
 
 <div class="grid w-full grid-cols-5 gap-8 mt-2">
 
-<div class="col-span-3">
+<div class="col-span-5">
 
 <br />
 
-Assessing **quantum resources** is crucial to certify a platform for
+Assessing **quantum resources** is crucial to certify a given platform (e.g. a material) as useful for
+
+<v-clicks>
 
 - quantum information processing
 - quantum sensing
-- quantum thermodynamics, ...
+- quantum thermodynamics
+- ...
 
-<v-click>
+</v-clicks>
 
-&nbsp;&nbsp;&nbsp;&nbsp; -> must **quantify** them, with **appropriate monotones**
-
-</v-click>
-
-<br />
+<span style="display: block; height: 5px;"></span>
 
 <v-click>
 
@@ -61,26 +58,28 @@ Our community's **bet** on the third quantum revolution:
 
 <v-clicks>
 
-- strong interactions may grant **richer quantum resources** with respect to other platforms
-- these resources are **operationally accessible** (devices)
+- strong interactions grant **richer quantum resources** with respect to other platforms
+- these resources are **operationally accessible** (hence useful for devices)
 
 </v-clicks>
 
-</div>
+<v-click>
 
-<div class="col-span-2 flex justify-center items-start">
-<img src="/images/armitage_quanta.jpg" class="h-108 w-auto" />
+&nbsp;&nbsp;&nbsp;&nbsp; ==-> important to **quantify** them, with **appropriate monotones**==
+
+</v-click>
+
 </div>
 
 </div>
 
 ---
 layout: default
-title: Many such resources out there
+title: Different resource axes
 slide_info: false
 ---
 
-# Many such resources out there...
+# Quantum resources of correlated fermions
 
 <div class="flex justify-center mt-8">
 <img src="/images/resources.svg" class="w-full" />
@@ -93,33 +92,32 @@ slide_info: false
 ---
 layout: default
 title: Quantum resources of correlated fermions
+transition: slide-up
 slide_info: false
 ---
 
 # Quantum resources of correlated fermions
 
-<div class="grid w-full grid-cols-5 gap-8 mt-4">
+<br>
 
-<div class="col-span-2 flex justify-center items-start">
+<div class="grid w-full grid-cols-6 gap-6 mt-4">
+
+<div class="col-span-3 flex justify-center items-start">
 <img src="/images/resources_axes.svg" class="w-full" />
 </div>
 
 <div class="col-span-3 mt-6">
 
-There are **many** of them
 
-<v-click>
-
-<br />
-
-For **strongly correlated fermions** we focus on two of them:
-
-</v-click>
+For **correlated fermions** the usual focus is on
 
 <v-clicks>
 
-- **nongaussianity** (or nonfreeness)
-- **operationally accessible entanglement**
+- **nonfreeness** (or nongaussianity)    
+  -> inter-particle correlations
+
+- **operationally accessible entanglement**     
+  -> useful spatial correlations
 
 </v-clicks>
 
@@ -127,9 +125,14 @@ For **strongly correlated fermions** we focus on two of them:
 
 <br />
 
-... and we just started looking at **quantum magic**    
-&nbsp;&nbsp;&nbsp;&nbsp; -> very hard for mixed states,    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; only the Hubbard dimer so far
+... we just started looking at **quantum magic**     
+
+&nbsp;&nbsp;&nbsp;&nbsp; -> relevant for digital quantum circuits    
+
+&nbsp;&nbsp;&nbsp;&nbsp; -> very hard for mixed states     
+
+&nbsp;&nbsp;&nbsp;&nbsp; -> so far, only simple statements    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (local magic, Hubbard dimer)
 
 </v-click>
 
@@ -149,16 +152,20 @@ slide_info: false
 
 <br />
 
-A wealth of results for **pure states** and low-dimensional systems    
-&nbsp;&nbsp;&nbsp;&nbsp; -> tensor network techniques
+A wealth of results for **pure states** and/or **low-dimensional** systems 
+
+&nbsp;&nbsp;&nbsp;&nbsp; -> tensor networks are optimally applied
+
 
 <v-click>
 
 <br />
 
-Real systems are naturally found in **mixed states**    
+Real systems are usually **mixed**    
+
 &nbsp;&nbsp;&nbsp;&nbsp; -> even the most basic questions    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; can become intractable
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; can become intractable for the      
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; whole system...
 
 </v-click>
 
@@ -166,7 +173,9 @@ Real systems are naturally found in **mixed states**
 
 <br />
 
-**Quantum embedding:** focus on **local and quasilocal** open subsystems, with no explicit treatment of their environment
+**Quantum embedding:**   
+Focus on **local and quasilocal open subsystems**, whose environment is    
+not explicitly addressed
 
 </v-click>
 
@@ -454,10 +463,11 @@ Stabilizer states are **classically cheap**:
 
 ---
 layout: default
-title: Open systems
+title: Quantum embedding and open subsystems
+transition: slide-up
 ---
 
-<div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
+<div class="neversink-rose-scheme ns-c-bind-scheme"> 
 
 # &nbsp; Quantum embedding amounts to focus on open systems
 </div>
@@ -468,26 +478,35 @@ title: Open systems
 
   <div class="grid-item grid-col-span-2 ml-7"> 
 
-  <br />
+  <span style="display: block; height: 5px;"></span>
 
-  Take a nondegenerate system at **zero temperature** (it is fully quantum)
+  Take a **nondegenerate** system at **zero T**    
+  -> surely in a pure quantum state
 
   <v-click>
 
-  <br />
+  <span style="display: block; height: 5px;"></span>
 
-  An embedded local orbital is an **open** quantum system, described by a **mixed** reduced density matrix
+  Any local orbital is an **open** quantum system described by a **mixed** reduced density matrix
 
   </v-click>
 
   <v-click>
 
-  <br />
+  <span style="display: block; height: 5px;"></span>
 
-  -> an _effective local description_    
-  &nbsp;&nbsp;&nbsp;&nbsp; of **classical correlations**,    
-  &nbsp;&nbsp;&nbsp;&nbsp; accounting for quantum correlations    
-  &nbsp;&nbsp;&nbsp;&nbsp; with the environment
+  -> **its classical correlations** provide       
+  &nbsp;&nbsp;&nbsp; an **_effective local description_** for    
+  &nbsp;&nbsp;&nbsp; the nonlocal quantum correlations    
+  &nbsp;&nbsp;&nbsp; with the rest of the lattice
+
+  </v-click>
+
+  <span style="display: block; height: 5px;"></span>
+
+  <v-click>
+
+  ==Natural setting for quantum embedding!==
 
   </v-click>
 
@@ -500,16 +519,20 @@ layout: default
 title: Diagonal local density matrix
 ---
 
-<div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
+<!-- <div class="neversink-yellow-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Hubbard-like models: diagonal local density matrix
-</div>
+# &nbsp; Hubbard-like systems: diagonal local density matrix
+</div> -->
+
+# ==**Hubbard** systems: the **local** density matrix is **diagonal**==
 
 <div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-8 mb-auto">
 
   <div class="grid-item grid-col-span-2 ml-3.5"> 
 
-  The SU(2)⊗U(1) symmetry of the Hubbard interaction: **charge and magnetization** are conserved on the whole lattice
+  SU(2) ⊗ U(1) symmetry of Hubbard-like models   
+
+  -> **spin-resolved charge** is globally conserved
 
   <img src="/images/hubbard_lattice.svg" class="w-full mt-8" />
 
@@ -519,13 +542,25 @@ title: Diagonal local density matrix
 
   <v-click>
 
-  Additive quantities -> a **local symmetry** holds for the density matrix of a single orbital<sup>1</sup>
+  Additive quantity: $N_\sigma = \sum_i n_{i\sigma}$
+  
+  
+  
+  -> a **local symmetry** holds for single orbitals
+
+  $$ 
+  \rho = \mathrm{e}^{\mathrm{i}N_\sigma} \rho\,\, \mathrm{e}^{-\mathrm{i}N_\sigma} \\
+  \Downarrow \\[.5ex]
+  \rho_i \coloneqq \mathrm{Tr}_{j\neq i}\,\rho = \mathrm{e}^{\mathrm{i}n_{i\sigma}} \rho_i\,\, \mathrm{e}^{-\mathrm{i}n_{i\sigma}}
+  $$
 
   </v-click>
 
+  <span style="display: block; height: 5px;"></span>
+
   <v-click>
 
-  The local $\rho_i$ is **diagonal**, fixed by simple quantities:
+  -> $\rho_i$ is **diagonal** and fixed by simple quantities<sup>1</sup>
   $$
   \small
   \rho_i = \begin{pmatrix} \delta_i + \mathcal{D}_i & 0 & 0 & 0 \\ 0 & \langle n_{i\uparrow}\rangle - \mathcal{D}_i & 0 & 0 \\ 0 & 0 & \langle n_{i\downarrow}\rangle - \mathcal{D}_i & 0 \\ 0 & 0 & 0 & \mathcal{D}_i \end{pmatrix}
@@ -534,17 +569,17 @@ title: Diagonal local density matrix
 
   </v-click>
 
-  <v-click>
+  <!-- <v-click>
 
-  -> readily built within **DMFT**
+  -> readily built within **DMFT**, **gRISB**...
 
-  </v-click>
+  </v-click> -->
 
   </div>
 
 </div>
 
-<div class="absolute bottom-4 left-14" v-click="1">
+<div class="absolute bottom-4 left-14" v-click="2">
 <kbd> <sup>1</sup> C. Walsh et al., PRX Quantum <b>1</b>, 020310 (2020) </kbd>
 </div>
 
