@@ -133,7 +133,7 @@ For **correlated fermions** the usual focus is on
 &nbsp;&nbsp;&nbsp;&nbsp; -> very hard to assess in mixed states     
 
 &nbsp;&nbsp;&nbsp;&nbsp; -> so far, only simple statements    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (local magic, Hubbard dimer)
+&nbsp;&nbsp;&nbsp;&nbsp; &ensp;&nbsp;&thinsp; (local magic, Hubbard dimer)
 
 </v-click>
 
@@ -254,7 +254,7 @@ T_\rho \equiv C_\rho
 $$
 
 -> the total correlations of a pseudo-classical    
-&nbsp;&nbsp;&nbsp; state are just its classical correlations
+&ensp;&nbsp;&thinsp; state are just its classical correlations
 
 </v-click>
 
@@ -281,12 +281,12 @@ title: Nongaussianity
   Free fermions are described by **Gaussian states**    
 
   -> Hartree-Fock thermal (Gibbs) states      
-  &nbsp;&nbsp;&nbsp; [Slater determinants when pure]
+  &ensp;&nbsp;&thinsp; [Slater determinants when pure]
 
   <v-click>
 
   -> the distance from the free set quantifies   
-  &nbsp;&nbsp;&nbsp;&nbsp; **correlations between electrons**
+  &ensp;&nbsp;&thinsp; **correlations between electrons**
 
   </v-click>
 
@@ -468,8 +468,8 @@ A wealth of results for **pure states** and/or **low-dimensional** systems
 Real systems are usually **mixed**    
 
 &nbsp;&nbsp;&nbsp;&nbsp; -> even the most basic questions    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; can become intractable for the      
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; whole system...
+&nbsp;&nbsp;&nbsp;&nbsp; &ensp;&nbsp;&thinsp; can become intractable for the      
+&nbsp;&nbsp;&nbsp;&nbsp; &ensp;&nbsp;&thinsp; whole system...
 
 </v-click>
 
@@ -518,9 +518,9 @@ transition: slide-up
   <span style="display: block; height: 5px;"></span>
 
   -> **its classical correlations** provide       
-  &nbsp;&nbsp;&nbsp; an **_effective local description_** for    
-  &nbsp;&nbsp;&nbsp; the nonlocal quantum correlations    
-  &nbsp;&nbsp;&nbsp; with the rest of the lattice
+  &ensp;&nbsp;&thinsp; an **_effective local description_** for    
+  &ensp;&nbsp;&thinsp; the nonlocal quantum correlations    
+  &ensp;&nbsp;&thinsp; with the rest of the lattice
 
   </v-click>
 
@@ -706,8 +706,8 @@ title: Local nonfreeness
   <v-click>
 
   -> it coincides with the _local nonfreeness_<sup>1</sup>    
-  &nbsp;&nbsp;&nbsp;&nbsp; $I(\uparrow{:}\downarrow) \equiv \mathcal{N}(\rho_i)$, thus **electrons are**       
-  &nbsp;&nbsp;&nbsp;&nbsp; **classically correlated on a single site**
+  &ensp;&nbsp;&thinsp; $I(\uparrow{:}\downarrow) \equiv \mathcal{N}(\rho_i)$, thus **electrons are**       
+  &ensp;&nbsp;&thinsp; **classically correlated on a single site**
 
   </v-click>
 
@@ -807,7 +807,7 @@ transition: slide-left
   <br />
 
   -> local nonfreeness should be very **sensitive to**  
-  &nbsp;&nbsp;&nbsp;&nbsp; **nonlocal quantum fluctuations/correlations!**    
+  &ensp;&nbsp;&thinsp; **nonlocal quantum fluctuations/correlations!**    
 
   </v-click>
 
@@ -893,9 +893,9 @@ transition: slide-left
   <br />
 
   -> AFM ordering introduces **nonlocal**    
-  &nbsp;&nbsp;&nbsp;&nbsp; **quantum entanglement**, that local    
-  &nbsp;&nbsp;&nbsp;&nbsp; embedding methods cannot model      
-  &nbsp;&nbsp;&nbsp;&nbsp; (ideal Néel state <--> product state)
+  &ensp;&nbsp;&thinsp; **quantum entanglement**, that local    
+  &ensp;&nbsp;&thinsp; embedding methods cannot model      
+  &ensp;&nbsp;&thinsp; (ideal Néel state <--> product state)
 
   </v-click>
 
@@ -954,7 +954,7 @@ interaction-driven **Mott transition** ($Z \to 0$)
 $I(\uparrow{:}\downarrow)$ grows with $U$, approaching **1 bit**    
 
 &nbsp;&nbsp;&nbsp;&nbsp; -> the maximum for a pseudo-classical    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pair of qubits (↑ and ↓)
+&nbsp;&nbsp;&nbsp;&nbsp; &ensp;&nbsp;&thinsp; pair of qubits (↑ and ↓)
 
 </v-click>
 
@@ -991,7 +991,7 @@ To explore **nonlocal entanglement** we
 start from the **simplest building block**: 
 
 -> the entanglement between **two sites**     
-&nbsp;&nbsp;&nbsp; (neighboring or farther in the lattice...)
+&ensp;&nbsp;&thinsp; (neighboring or farther in the lattice...)
 
 <span style="display: block; height: 5px;"></span>
 
@@ -1287,12 +1287,12 @@ transition: slide-up
 
   &nbsp;&nbsp;&nbsp;&nbsp;
   -> We can define ${\color{#3D81F6}\mathcal{N}^{\uparrow\downarrow}_{ij}}$ and ${\color{#FB2D45}\mathcal{N}^\mathrm{hd}_{ij}}$ by restricting  
-  &nbsp;&nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp; &ensp;&nbsp;&thinsp;
   the $\mathrm{SVD}$ to these blocks
 
   &nbsp;&nbsp;&nbsp;&nbsp;
   -> We would have $\mathcal{N}^{\tiny\text{P-SSR}}_{ij} = {\color{#3D81F6}\mathcal{N}^{\uparrow\downarrow}_{ij}} \overset{\star}{+} {\color{#FB2D45}\mathcal{N}^\mathrm{hd}_{ij}}$     
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp; &ensp;&nbsp;&thinsp;
   $\tiny^\star\text{the composition rule for negativities involves a logarithm}$ 
 
   - Our way to define ${\color{#F59D13}\mathcal{N}^{\mathrm{F}t}_{ij}}$ is just as     
@@ -1503,7 +1503,7 @@ transition: slide-up
   - Remarkably, ${\color{#3D81F6}\mathcal{N}^{\uparrow\downarrow}_{\langle ij \rangle}}$ vanishes exactly in the Fermi liquid  
 
     --> spin singlets are killed by    
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; overdoping the Mott phase
+    &ensp;&nbsp;&nbsp;&nbsp; overdoping the Mott phase
 
 <v-clicks> 
 
@@ -1511,12 +1511,12 @@ transition: slide-up
     instead finite (but small)    
 
     --> holon-doublon pairs barely    
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; survive the doping transition
+    &ensp;&nbsp;&nbsp;&nbsp; survive the doping transition
 
   - ${\color{#F59D13}\mathcal{N}^{\mathrm{F}t}_{\langle ij \rangle}}$ stays large ($\sim\!0.3$ bit)    
 
     --> overdoped entanglement is    
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; dominated by the hoppings
+    &ensp;&nbsp;&nbsp;&nbsp; dominated by the hoppings
 
 </v-clicks>
 
@@ -2221,7 +2221,7 @@ title: Backup Magic 2 Clifford operations
   <v-click>
 
   -> they map stabilizer states into stabilizer states    
-  &nbsp;&nbsp;&nbsp;&nbsp; (just relabel the stabilizers: $g_k \to U g_k U^\dagger$)
+  &ensp;&nbsp;&thinsp; (just relabel the stabilizers: $g_k \to U g_k U^\dagger$)
 
   </v-click>
 
@@ -2294,8 +2294,8 @@ title: Backup Magic 3 tableau
   Exponential -> **quadratic** memory cost
 
   -> just as for **free fermions**:    
-  &nbsp;&nbsp;&nbsp;&nbsp; a Gaussian state is fixed by its    
-  &nbsp;&nbsp;&nbsp;&nbsp; $N \times N$ one-body density matrix $\gamma$
+  &ensp;&nbsp;&thinsp; a Gaussian state is fixed by its    
+  &ensp;&nbsp;&thinsp; $N \times N$ one-body density matrix $\gamma$
 
   </v-click>
 
