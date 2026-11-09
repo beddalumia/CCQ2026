@@ -723,11 +723,11 @@ title: Local nonfreeness
   <br>
 
   $$
-  \rho_{i\uparrow} = \mathrm{tr}_\downarrow \rho_i = \begin{pmatrix} {\color{#D8760E}\langle n_{i\uparrow}\rangle} & 0 \\ 0 & {\color{#D848EE}1-\langle n_{i\uparrow}\rangle} \end{pmatrix}
+  \rho_{i\uparrow} = \mathrm{tr}_\downarrow \rho_i = \begin{pmatrix} {\color{#D8760E}\langle n_{i\uparrow}\rangle} & 0 \\ 0 & {\color{#A855F7}1-\langle n_{i\uparrow}\rangle} \end{pmatrix}
   $$
 
   $$
-  \rho_{i\downarrow} = \mathrm{tr}_\uparrow \rho_i = \begin{pmatrix} {\color{#D8760E}\langle n_{i\downarrow}\rangle} & 0 \\ 0 & {\color{#D848EE}1-\langle n_{i\downarrow}\rangle} \end{pmatrix}
+  \rho_{i\downarrow} = \mathrm{tr}_\uparrow \rho_i = \begin{pmatrix} {\color{#D8760E}\langle n_{i\downarrow}\rangle} & 0 \\ 0 & {\color{#A855F7}1-\langle n_{i\downarrow}\rangle} \end{pmatrix}
   $$
 
   </div>
@@ -737,7 +737,7 @@ title: Local nonfreeness
   <div v-click="2">
 
   $$
-  \mathcal{N}(\rho_i) = \underbrace{S({\color{#D8760E}\gamma_\rho}) + S({\color{#D848EE}\mathbb{1}-\gamma_\rho})}_{s_{i\uparrow}\,+\,s_{i\downarrow}} - \underbrace{S(\rho_i)}_{s_i}
+  \mathcal{N}(\rho_i) = \underbrace{S({\color{#D8760E}\gamma_\rho}) + S({\color{#A855F7}\mathbb{1}-\gamma_\rho})}_{s_{i\uparrow}\,+\,s_{i\downarrow}} - \underbrace{S(\rho_i)}_{s_i}
   $$
 
   $$
@@ -1130,7 +1130,7 @@ title: Partial Transposing 2
   $$\rho = \begin{pmatrix} A_{11} & A_{12} & \dots & A_{1n} \\ A_{21} & A_{22} & & \\ \vdots & & \ddots & \\ A_{n1} & & & A_{nn} \end{pmatrix}$$
   &nbsp;&nbsp;&nbsp;&nbsp;where $n = \dim \mathcal{F}_\mathrm{A}$, and $\dim A_{ij} \equiv \dim \mathcal{F}_\mathrm{B}$
 
-$$\rho^{\color{#D848EE}T\!_{_{_\mathrm{B}}}} = \begin{pmatrix} A_{11}^{\color{#D848EE}T} & A_{12}^{\color{#D848EE}T} & \dots & A_{1n}^{\color{#D848EE}T} \\ A_{21}^{\color{#D848EE}T} & A_{22}^{\color{#D848EE}T} & & \\ \vdots & & \ddots & \\ A_{n1}^{\color{#D848EE}T} & & & A_{nn}^{\color{#D848EE}T} \end{pmatrix}$$
+$$\rho^{\color{#EC4899}T\!_{_{_\mathrm{B}}}} = \begin{pmatrix} A_{11}^{\color{#EC4899}T} & A_{12}^{\color{#EC4899}T} & \dots & A_{1n}^{\color{#EC4899}T} \\ A_{21}^{\color{#EC4899}T} & A_{22}^{\color{#EC4899}T} & & \\ \vdots & & \ddots & \\ A_{n1}^{\color{#EC4899}T} & & & A_{nn}^{\color{#EC4899}T} \end{pmatrix}$$
 
   </div>
 
@@ -1188,15 +1188,15 @@ To account for the ==$\mathrm{fermionic}$== nature of the state the partial tran
 <br />
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
-$\rho^{\color{#D848EE}T\!_{_{_\mathrm{B}}}} = \displaystyle\sum_{\Psi^\mathrm{A}_\lambda}\sum_{\Psi^\mathrm{A}_\nu}\sum_{\Psi^\mathrm{B}_\lambda}\sum_{\Psi^\mathrm{B}_\nu}
+$\rho^{\color{#EC4899}T\!_{_{_\mathrm{B}}}} = \displaystyle\sum_{\Psi^\mathrm{A}_\lambda}\sum_{\Psi^\mathrm{A}_\nu}\sum_{\Psi^\mathrm{B}_\lambda}\sum_{\Psi^\mathrm{B}_\nu}
     \langle{\Psi^\mathrm{A}_\lambda\Psi_\lambda^\mathrm{B}}|{\rho}|{\Psi^\mathrm{A}_\nu\Psi_\nu^\mathrm{B}} \rangle
     |{\Psi^\mathrm{A}_\lambda}\rangle\langle{\Psi^\mathrm{A}_\nu}| \otimes 
-    \Bigl(|{\Psi^\mathrm{B}_\lambda}\rangle\langle{\Psi^\mathrm{B}_\nu}|\Bigr)^{\color{#D848EE}\!\!T}$
+    \Bigl(|{\Psi^\mathrm{B}_\lambda}\rangle\langle{\Psi^\mathrm{B}_\nu}|\Bigr)^{\color{#EC4899}\!\!T}$
 <br />
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 $\,\,=\displaystyle\sum_{\Psi^\mathrm{A}_\lambda}\sum_{\Psi^\mathrm{A}_\nu}\sum_{\Psi^\mathrm{B}_\lambda}\sum_{\Psi^\mathrm{B}_\nu}
-    \langle{\Psi^\mathrm{A}_\lambda\Psi^\mathrm{B}_{\color{#D848EE}\nu}}|{\rho}|{\Psi^\mathrm{A}_\nu\Psi^\mathrm{B}_{\color{#D848EE}\lambda}}\rangle
+    \langle{\Psi^\mathrm{A}_\lambda\Psi^\mathrm{B}_{\color{#EC4899}\nu}}|{\rho}|{\Psi^\mathrm{A}_\nu\Psi^\mathrm{B}_{\color{#EC4899}\lambda}}\rangle
     |{\Psi^\mathrm{A}_\lambda}\rangle\langle{\Psi^\mathrm{A}_\nu}| \otimes |{\Psi^\mathrm{B}_\lambda}\rangle\langle{\Psi^\mathrm{B}_\nu}|$ ==$\exp\!\left(i\pi\phi_{\lambda\nu}^\mathrm{AB}\right)$==
 <br />
 
@@ -1221,13 +1221,13 @@ $$
 If asked "why the negativity": for the superselected blocks, which are two-qubit states, the logarithmic negativity is the exact entanglement cost under PPT operations (Audenaert, Plenio, Eisert, PRL 90, 027901 (2003)), i.e. it counts ebits.
 
 $$
-\rho^{\color{#D848EE}T\!_{_{_\mathrm{B}}}}
+\rho^{\color{#EC4899}T\!_{_{_\mathrm{B}}}}
     = \sum_{\Psi^\mathrm{A}_\lambda}\sum_{\Psi^\mathrm{A}_\nu}\sum_{\Psi^\mathrm{B}_\lambda}\sum_{\Psi^\mathrm{B}_\nu}
     \langle{\Psi^\mathrm{A}_\lambda\Psi_\lambda^\mathrm{B}}|{\rho}|{\Psi^\mathrm{A}_\nu\Psi_\nu^\mathrm{B}} \rangle
     |{\Psi^\mathrm{A}_\lambda}\rangle\langle{\Psi^\mathrm{A}_\nu}| \otimes 
-    \Bigl(|{\Psi^\mathrm{B}_\lambda}\rangle\langle{\Psi^\mathrm{B}_\nu}|\Bigr)^{\color{#D848EE}\!\!T} \\
+    \Bigl(|{\Psi^\mathrm{B}_\lambda}\rangle\langle{\Psi^\mathrm{B}_\nu}|\Bigr)^{\color{#EC4899}\!\!T} \\
     = \sum_{\Psi^\mathrm{A}_\lambda}\sum_{\Psi^\mathrm{A}_\nu}\sum_{\Psi^\mathrm{B}_\lambda}\sum_{\Psi^\mathrm{B}_\nu}
-    \langle{\Psi^\mathrm{A}_\lambda\Psi^\mathrm{B}_{\color{#D848EE}\nu}}|{\rho}|{\Psi^\mathrm{A}_\nu\Psi^\mathrm{B}_{\color{#D848EE}\lambda}}\rangle
+    \langle{\Psi^\mathrm{A}_\lambda\Psi^\mathrm{B}_{\color{#EC4899}\nu}}|{\rho}|{\Psi^\mathrm{A}_\nu\Psi^\mathrm{B}_{\color{#EC4899}\lambda}}\rangle
     |{\Psi^\mathrm{A}_\lambda}\rangle\langle{\Psi^\mathrm{A}_\nu}| \otimes |{\Psi^\mathrm{B}_\lambda}\rangle\langle{\Psi^\mathrm{B}_\nu}|  \colorbox{#FDE589}{\color{#D8760E}$\exp{i\pi\phi_{nm}^\mathrm{AB}}$}
 $$ -->
 
