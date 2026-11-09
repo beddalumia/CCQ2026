@@ -1032,7 +1032,7 @@ title: Symmetries of a mixed Hubbard dimer 1
 
 ---
 title: Symmetries of a mixed Hubbard dimer 2
-transition: none
+transition: slide-up
 ---
 
 <div class="neversink-green-light-scheme ns-c-bind-scheme"> 
@@ -1073,6 +1073,40 @@ transition: none
 
 ---
 layout: default
+title: PSSR
+---
+
+# Operational accessibility: fermionic superselection rules
+
+<br />
+
+<div class="neversink-pink-light-scheme ns-c-bind-scheme"> 
+&nbsp; Operationally accessible entanglement: parity superselection rule (P-SSR)
+</div>  
+  <v-clicks>
+
+  - **Fundamental rule** of quantum mechanics :   
+    -> No superpositions of states with different parity of the electron number<sup>1</sup>   
+  - It surely applies to whole and reduced states of a fermionic system   
+    -> in practice applies to any _local_ operation<sup>2</sup> $\Rightarrow$ $\color{#F59D13}\Delta n = 1$ amplitudes are **operationally inaccessible**
+  - Even stronger (physical/formal) arguments for the local P-SSR:   
+    -> It is needed by the no-signaling theorem<sup>3</sup>    
+    -> It is required for mathematical consistency<sup>4</sup>    
+    -> It ensures a thermal death<sup>5</sup> (high-$T$ states should not be complex)<sup>6</sup>  
+
+  </v-clicks>
+   
+
+
+<kbd v-click="1"> <sup>1</sup> Wick _et al._, *The Intrinsic Parity of Elementary Particles*, Physical Review **88**, 101 (1952) </kbd>  
+<kbd v-click="2"> <sup>2</sup> Ding _et al._, _Physical entanglement between localized orbitals_, Quantum Sci. and Tech. **9**, 015005 (2023) </kbd>  
+<kbd v-click="3"> <sup>3</sup> Friis, _Reasonable fermionic quantum information theories require relativity_, New J. Phys. **18**, 033014 (2016) </kbd>  
+<kbd v-click="3"> <sup>4</sup> Szalay _et al._, _Fermionic systems for quantum information people_, J. Phys. A: Math. Theor. **54**, 393001 (2021) </kbd>  
+<kbd v-click="3"> <sup>5</sup> Bellomia _et al._, _Impact of superselection rules on fermionic thermal entanglement_, in preparation </kbd>    
+<kbd v-click="3"> <sup>6</sup> Bakshi _et al._, _High-temperature Gibbs states are unentangled and efficiently preparable_, arXiv:2403.16850  </kbd>
+
+---
+layout: default
 title: Partial Transposing 1
 transition: none
 ---
@@ -1092,7 +1126,7 @@ transition: none
   
   <div class="grid-item grid-col-span-2 ml-7"> 
 
-  Thanks to the _Peres-Horodecki_ criterion we can quantify the entanglement encoded in off-diagonal elements by **partial transposing**
+  Thanks to the _Peres-Horodecki_ criterion we can quantify the entanglement encoded in $\rho_{ij}$ with a **partial transpose**
 
   <v-click>
 
@@ -1125,7 +1159,7 @@ title: Partial Transposing 2
   
   <div class="grid-item grid-col-span-2 ml-7"> 
 
-  Thanks to the _Peres-Horodecki_ criterion we can quantify the entanglement encoded in off-diagonal elements by **partial transposing**
+  Thanks to the _Peres-Horodecki_ criterion we can quantify the entanglement encoded in $\rho_{ij}$ with a **partial transpose**
 
   $$\rho = \begin{pmatrix} A_{11} & A_{12} & \dots & A_{1n} \\ A_{21} & A_{22} & & \\ \vdots & & \ddots & \\ A_{n1} & & & A_{nn} \end{pmatrix}$$
   &nbsp;&nbsp;&nbsp;&nbsp;where $n = \dim \mathcal{F}_\mathrm{A}$, and $\dim A_{ij} \equiv \dim \mathcal{F}_\mathrm{B}$
@@ -1135,40 +1169,6 @@ $$\rho^{\color{#EC4899}T\!_{_{_\mathrm{B}}}} = \begin{pmatrix} A_{11}^{\color{#E
   </div>
 
 </div>
-
----
-layout: default
-title: SSR I
----
-
-# Operational accessibility: fermionic superselection rules
-
-<br />
-
-<div class="neversink-pink-light-scheme ns-c-bind-scheme"> 
-&nbsp; Operationally accessible entanglement: parity superselection rule (P-SSR)
-</div>  
-  <v-clicks>
-
-  - **Fundamental rule** of quantum mechanics :   
-    -> No superpositions of states with different parity of the electron number<sup>1</sup>   
-  - It surely applies to full and reduced states of a fermionic system   
-    -> in practice it applies to any _local_ operation<sup>2</sup> (**operational access**)
-  - Even stronger (physical/formal) arguments for the local P-SSR:   
-    -> It is needed by the no-signaling theorem<sup>3</sup>    
-    -> It is required for mathematical consistency<sup>4</sup>    
-    -> It ensures a thermal death<sup>5</sup> (high-$T$ states should not be complex)<sup>6</sup>  
-
-  </v-clicks>
-   
-
-
-<kbd v-click="1"> <sup>1</sup> Wick _et al._, *The Intrinsic Parity of Elementary Particles*, Physical Review **88**, 101 (1952) </kbd>  
-<kbd v-click="2"> <sup>2</sup> Ding _et al._, _Physical entanglement between localized orbitals_, Quantum Sci. and Tech. **9**, 015005 (2023) </kbd>  
-<kbd v-click="3"> <sup>3</sup> Friis, _Reasonable fermionic quantum information theories require relativity_, New J. Phys. **18**, 033014 (2016) </kbd>  
-<kbd v-click="3"> <sup>4</sup> Szalay _et al._, _Fermionic systems for quantum information people_, J. Phys. A: Math. Theor. **54**, 393001 (2021) </kbd>  
-<kbd v-click="3"> <sup>5</sup> Bellomia _et al._, _Impact of superselection rules on fermionic thermal entanglement_, in preparation </kbd>    
-<kbd v-click="3"> <sup>6</sup> Bakshi _et al._, _High-temperature Gibbs states are unentangled and efficiently preparable_, arXiv:2403.16850  </kbd>
 
 ---
 layout: default
@@ -1233,57 +1233,12 @@ $$ -->
 
 ---
 layout: default
-title: P-SSR amplitudes have trivial phases
+title: Symmetry resolution
 transition: slide-up
 ---
 
 
 <div class="neversink-pink-light-scheme ns-c-bind-scheme"> 
-
-
-# &nbsp; P-SSR amplitudes have trivial phases
-</div>
-
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
-
-  <div class="grid-item grid-col-span-2 h-91"><img src="/images/cdmft_partial_transpose.svg" class="h-full w-auto ml-3.5" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <kbd> Partial transposed on one of the two sites  </kbd></div>
-  
-  <div class="grid-item grid-col-span-2 ml-7"> 
-
-  <br />
-
-  **Note that**
-  
-  <v-clicks>
-
-  - the ==$\exp(i\pi\phi_{\lambda\nu}^{ij})$== phase is nontrivial only for the elements in the dimer density matrix that ==break the local P-SSR==
-  
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  -> ${\Large \color{#3D81F6}\rho_{_{\uparrow\downarrow}}\!}$ and ${\Large \color{#F43F5E}\rho_{_\mathrm{hd}}}$ give qubit-like entanglement    
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-   (e.g. thermal death, typically short range...)
-  <br /><br />
-
-  - If we __resolve__ the three contributions to $\mathcal{N}^\mathrm{F}_{ij}$ we
-    might access meaningful physical insight    
-    (RVB vs holon-doublon binding vs hopping)
-
-  </v-clicks>
-
-  </div>
-
-</div>
-
----
-layout: default
-title: A way out
-transition: slide-up
----
-
-
-<div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
 
 
 # &nbsp; How to define our symmetry resolution 
@@ -1360,7 +1315,7 @@ transition: none
 
 <v-clicks>
 
-- Plaquette CDMFT at $T=0$
+- Plaquette CDMFT at $\small T=0$
 
 - ED-type diagonalization
 
@@ -1619,7 +1574,7 @@ title: Hubbard dimer at finite temperature
 # &nbsp; Hubbard dimer: quantum resources at finite temperature
 </div>
 
-<div class="flex justify-center mt-10">
+<div class="flex justify-center mt-17">
 <img src="/images/dimer_resources_NG.svg" class="w-full" />
 </div>
 
@@ -1661,18 +1616,20 @@ title: Take-home
 
 <br />
 
-- **Local** density matrices of Hubbard systems are **pseudo-classical** (no discord, no magic), yet their **nongaussianity** is very sensitive to **nonlocal** quantum correlations.
-- Symmetry resolution splits the **two-site** entanglement into ${\color{#F59D13}\text{hopping}}$, ${\color{#FB2D45}\text{holon-doublon}}$ and ${\color{#3D81F6}\text{spin-singlet}}$ contributions. **The last two are operationally accessible.**
-- **Mott insulator and pseudogap**: nearest-neighbor **singlet entanglement dominates**. **Fermi liquid**: hopping dominates.
-- **Accessible entanglement has a thermal death** (around $T^*$ for spin singlets), as quantum magic. Nongaussianity survives at all $T$.
+- **Local** density matrices of Hubbard systems are **pseudo-classical** (no local quantum correlations, no local quantum magic), yet their **nongaussianity** is very sensitive to **nonlocal quantum correlations**.
+- **Symmetry resolution** splits the **two-site entanglement** into ${\color{#F59D13}\text{hopping-induced}}$, ${\color{#FB2D45}\text{holon-doublon}}$ and ${\color{#3D81F6}\text{spin-singlet}}$ contributions. **The last two are operationally accessible.**
+- **Mott insulator and pseudogap**: nearest-neighbor **singlet entanglement dominates**.     
+  **Fermi liquid**: hopping-induced entanglement dominates. **Holon-doublon** important near the MIT.
+- **Accessible entanglement has a thermal death**, close to $\small T^*$ for spin singlets within the pseudogap.    
+  In the Hubbard dimer also quantum magic has a thermal death. Nonfreeness survives at all finite $\small T$.
 
-<div class="flex justify-around mt-8">
-  <div class="text-center text-sm"><QRCode value="https://doi.org/10.1103/cqfh-mbwk" :size="90" render-as='svg'/> Local correlations</div>
-  <div class="text-center text-sm"><QRCode value="https://arxiv.org/abs/2605.18494" :size="90" render-as='svg'/> Quantum magic</div>
-  <div class="text-center text-sm"><QRCode value="https://doi.org/10.1103/PhysRevB.109.115104" :size="90" render-as='svg'/>
+<div class="flex justify-around mt-6">
+  <div class="text-center text-sm"><QRCode value="https://doi.org/10.1103/cqfh-mbwk" :size="100" render-as='svg'/> Local classical </div>
+  <div class="text-center text-sm"><QRCode value="https://arxiv.org/abs/2605.18494" :size="100" render-as='svg'/> Quantum magic</div>
+  <div class="text-center text-sm"><QRCode value="https://doi.org/10.1103/PhysRevB.109.115104" :size="100" render-as='svg'/>
   MIT in CDMFT</div>
-  <div class="text-center text-sm"><QRCode value="https://arxiv.org/abs/2610.34470" :size="90" render-as='svg'/> Doped CDMFT</div>
-  <div class="text-center text-sm"><QRCode value="https://arxiv.org/abs/2605.31240" :size="90" render-as='svg'/> Pseudogap</div>
+  <div class="text-center text-sm"><QRCode value="https://arxiv.org/abs/2610.34470" :size="100" render-as='svg'/> Doped CDMFT</div>
+  <div class="text-center text-sm"><QRCode value="https://arxiv.org/abs/2605.31240" :size="100" render-as='svg'/> Pseudogap</div>
 </div>
 
 <!--
@@ -1731,7 +1688,7 @@ title: Backup quantum nongaussianity
 # &nbsp; Backup: Hubbard dimer, quantum nongaussianity
 </div>
 
-<div class="flex justify-center mt-10">
+<div class="flex justify-center mt-17">
 <img src="/images/dimer_resources_QNG.svg" class="w-full" />
 </div>
 
@@ -1816,6 +1773,51 @@ title: ASCI
 $2\times4\,$ ladder via Adaptive Sampling Configuration Interaction
 
 </div>
+</div>
+
+---
+layout: default
+title: Backup P-SSR amplitudes have trivial phases
+transition: slide-up
+---
+
+
+<div class="neversink-pink-light-scheme ns-c-bind-scheme"> 
+
+
+# &nbsp; Backup: P-SSR amplitudes have trivial phases
+</div>
+
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
+
+  <div class="grid-item grid-col-span-2 h-91"><img src="/images/cdmft_partial_transpose.svg" class="h-full w-auto ml-3.5" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <kbd> Partial transposed on one of the two sites  </kbd></div>
+  
+  <div class="grid-item grid-col-span-2 ml-7"> 
+
+  <br />
+
+  **Note that**
+  
+  <v-clicks>
+
+  - the ==$\exp(i\pi\phi_{\lambda\nu}^{ij})$== phase is nontrivial only for the elements in the dimer density matrix that ==break the local P-SSR==
+  
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  -> ${\Large \color{#3D81F6}\rho_{_{\uparrow\downarrow}}\!}$ and ${\Large \color{#F43F5E}\rho_{_\mathrm{hd}}}$ give qubit-like entanglement    
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+   (e.g. thermal death, typically short range...)
+  <br /><br />
+
+  - If we __resolve__ the three contributions to $\mathcal{N}^\mathrm{F}_{ij}$ we
+    might access meaningful physical insight    
+    (RVB vs holon-doublon binding vs hopping)
+
+  </v-clicks>
+
+  </div>
+
 </div>
 
 ---
