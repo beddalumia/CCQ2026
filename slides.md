@@ -625,7 +625,7 @@ title: No local quantum correlations
   <div class="grid-item grid-col-span-2 ml-7"> 
 
   Natural bipartition      
-  -> the local **↑ and ↓ spin-orbitals**    
+  -> **the local ↑ and ↓ spin-orbitals**    
 
   <v-click>
 
@@ -661,7 +661,7 @@ layout: default
 title: Local nonfreeness
 ---
 
-<div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
+<div class="neversink-purple-light-scheme ns-c-bind-scheme"> 
 
 # &nbsp; Local classical correlations = local nonfreeness
 </div>
@@ -670,11 +670,11 @@ title: Local nonfreeness
 
   <div class="grid-item grid-col-span-2 ml-3.5"> 
 
-  Local $\rho_i$ is **classically correlated** in the natural basis
+  $\rho_i$ is **classically correlated** in the natural basis
 
   <v-click>
 
-  Classical correlations: **mutual information** between ↑ and ↓
+  Classical correlations are then measured with the **mutual information** between ↑ and ↓
   $$
   I(\uparrow{:}\downarrow) = s_{i\uparrow} + s_{i\downarrow} - s_i
   $$
@@ -683,8 +683,9 @@ title: Local nonfreeness
 
   <v-click>
 
-  -> it coincides with the **local nonfreeness**<sup>1</sup>    
-  &nbsp;&nbsp;&nbsp;&nbsp; $I(\uparrow{:}\downarrow) \equiv \mathcal{N}(\rho_i)$
+  -> it coincides with the _local nonfreeness_<sup>1</sup>    
+  &nbsp;&nbsp;&nbsp;&nbsp; $I(\uparrow{:}\downarrow) \equiv \mathcal{N}(\rho_i)$, thus **electrons are**       
+  &nbsp;&nbsp;&nbsp;&nbsp; **classically correlated on a single site**
 
   </v-click>
 
@@ -692,8 +693,8 @@ title: Local nonfreeness
 
   <br />
 
-  $\rho_i$ is also a classical mixture of stabilizer states:    
-  **no local quantum magic** either<sup>2</sup>
+  $\rho_i$ is also a classical mixture of stabilizer states        
+  -> ==**no local quantum magic**<sup>2</sup>==
 
   </v-click>
 
@@ -703,7 +704,9 @@ title: Local nonfreeness
 
   <div class="relative h-44 img-stack">
 
-  <div class="absolute top-0 left-0 w-full" v-click.hide="2">
+  <div v-click=1 class="absolute top-0 left-0 w-full" v-click.hide="2">
+
+  <br>
 
   $$
   \rho_{i\uparrow} = \mathrm{tr}_\downarrow \rho_i = \begin{pmatrix} \langle n_{i\uparrow}\rangle & 0 \\ 0 & 1-\langle n_{i\uparrow}\rangle \end{pmatrix}
@@ -716,6 +719,8 @@ title: Local nonfreeness
   </div>
 
   <div class="absolute top-0 left-0 w-full" v-click="2">
+
+  <br>
 
   $$
   \rho_{i\uparrow} = \mathrm{tr}_\downarrow \rho_i = \begin{pmatrix} {\color{#D8760E}\langle n_{i\uparrow}\rangle} & 0 \\ 0 & {\color{#D848EE}1-\langle n_{i\uparrow}\rangle} \end{pmatrix}
@@ -753,6 +758,7 @@ title: Local nonfreeness
 ---
 layout: default
 title: Zero temperature
+transition: slide-left
 ---
 
 <div class="neversink-amber-light-scheme ns-c-bind-scheme"> 
@@ -768,22 +774,18 @@ title: Zero temperature
 
   <br />
 
-  At $T = 0$ a nondegenerate lattice system is in a **pure state**
+  For a **pure state** ($\small T = 0$ and no degeneracy)
 
-  <v-clicks>
-
-  - no **thermal** source of classical correlations
+  - **no thermal source** of classical correlations
   - local classical correlations must come from **quantum correlations with the environment**
-
-  </v-clicks>
+  - in the Hubbard model **all local correlations are classical** by spin and charge symmetry
 
   <v-click>
 
   <br />
 
-  -> local nonfreeness should be    
-  &nbsp;&nbsp;&nbsp;&nbsp; very **sensitive to nonlocal**    
-  &nbsp;&nbsp;&nbsp;&nbsp; **quantum fluctuations**
+  -> local nonfreeness should be very **sensitive to**  
+  &nbsp;&nbsp;&nbsp;&nbsp; **nonlocal quantum fluctuations/correlations!**    
 
   </v-click>
 
@@ -794,6 +796,7 @@ title: Zero temperature
 ---
 layout: default
 title: Neel state in infinite dimensions
+transition: slide-left
 ---
 
 <div class="neversink-amber-light-scheme ns-c-bind-scheme"> 
@@ -811,25 +814,27 @@ title: Neel state in infinite dimensions
 
   <v-clicks>
 
-  - the **antiferromagnetic insulator** is the ground state at all $U/D$
-  - local embedding (Gutzwiller, with and without ghosts) is close to DMFT
-  - local correlations $I(\uparrow{:}\downarrow)$ are **small**
+  - the **antiferromagnetic insulator** is the ground state at all interaction strengths $U/D$
+  - local embedding (Gutzwiller/RISB) is pretty **close to DMFT, especially with ghosts**
+  - local correlations $I(\uparrow{:}\downarrow)$ are **small**      
+    ($\leq$ 25 $\times$smaller then the maximum!)
 
   </v-clicks>
 
   </div>
 
-  <div class="grid-item grid-col-span-2 ml-7"><img src="/images/afm_bethe.svg" class="w-full h-auto" /></div>
+  <div class="grid-item grid-col-span-2 mt-9 ml-7"><img src="/images/afm_bethe.svg" class="w-full h-auto" /></div>
 
 </div>
 
 <div class="absolute bottom-4 left-14">
-<kbd> DMFT data: A. Amaricci &nbsp;--&nbsp; RISB and gRISB data: A. M. Tagliente </kbd>
+<kbd> DMFT data: courtesy of A. Amaricci  |  RISB and gRISB data: courtesy of A. M. Tagliente and I. Pasqua </kbd>
 </div>
 
 ---
 layout: default
 title: Neel state on the square lattice
+transition: slide-left
 ---
 
 <div class="neversink-amber-light-scheme ns-c-bind-scheme"> 
@@ -843,12 +848,11 @@ title: Neel state on the square lattice
 
   <br />
 
-  DMFT is no longer an exact benchmark (low dimension)
+  DMFT is no longer the benchmark (low dimension)
 
   <v-click>
 
-  &nbsp;&nbsp;&nbsp;&nbsp; -> compare with the **Heisenberg model**    
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; at $U \gg t$
+  -> compare with the **Heisenberg model**  ($U \gg t$)  
 
   </v-click>
 
@@ -864,15 +868,16 @@ title: Neel state on the square lattice
 
   <br />
 
-  -> Néel ordering introduces **long-range**    
-  &nbsp;&nbsp;&nbsp;&nbsp; **nonlocal entanglement**, which local    
-  &nbsp;&nbsp;&nbsp;&nbsp; embedding cannot model
+  -> AFM ordering introduces **nonlocal**    
+  &nbsp;&nbsp;&nbsp;&nbsp; **quantum entanglement**, that local    
+  &nbsp;&nbsp;&nbsp;&nbsp; embedding methods cannot model      
+  &nbsp;&nbsp;&nbsp;&nbsp; (ideal Néel state <--> product state)
 
   </v-click>
 
   </div>
 
-  <div class="grid-item grid-col-span-2 h-100 ml-7"><img src="/images/afm_square_heisenberg.svg" class="h-full w-auto" /></div>
+  <div class="grid-item grid-col-span-2 h-100 mt-3 ml-7"><img src="/images/afm_square_heisenberg.svg" class="h-full w-auto" /></div>
 
 </div>
 
@@ -897,7 +902,7 @@ title: Neel transition on the honeycomb lattice
 </div>
 
 <div class="absolute bottom-5 left-0 right-0 text-center">
-<kbd> AFQMC data courtesy of M. Raczkowski and F. Assaad &nbsp;--&nbsp; PRB <b>113</b>, 155158 (2026) </kbd>
+<kbd> AFQMC data: courtesy of M. Raczkowski and F. Assaad, PRB <b>113</b>, 155158 (2026) </kbd>
 </div>
 
 ---
@@ -910,7 +915,7 @@ backgroundSize: contain
 
 <div class="neversink-emerald-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Paramagnetic MIT
+# &nbsp; Mott-Hubbard physics
 </div>
 
 <br />
@@ -923,8 +928,9 @@ interaction-driven **Mott transition** ($Z \to 0$)
 <br />
 
 $I(\uparrow{:}\downarrow)$ grows with $U$, approaching **1 bit**    
-&nbsp;&nbsp;&nbsp;&nbsp; -> the maximum for a    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pseudo-classical pair of qubits
+
+&nbsp;&nbsp;&nbsp;&nbsp; -> the maximum for a pseudo-classical    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pair of qubits (↑ and ↓)
 
 </v-click>
 
@@ -932,15 +938,18 @@ $I(\uparrow{:}\downarrow)$ grows with $U$, approaching **1 bit**
 
 <br />
 
-The **paramagnetic Mott insulator** is **maximally correlated**    
-&nbsp;&nbsp;&nbsp;&nbsp; -> no correlation is lost    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; by local embedding
+Paramagnetic **Mott-Hubbard insulators** are correctly certified as **strongly correlated**    
+
+&nbsp;&nbsp;&nbsp;&nbsp; -> **local embedding** approaches somehow    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; do not miss nonlocal entanglement here
 
 </v-click>
 
 <br />
 
-<kbd> gRISB &nbsp;--&nbsp; PRB <b>113</b>, 155158 (2026) </kbd>
+<div class="absolute bottom-4 left-14">
+<kbd> G. Bellomia, A. Amaricci, and M. Capone, PRB <b>113</b>, 155158 (2026) </kbd>
+</div>
 
 ---
 layout: image-right
