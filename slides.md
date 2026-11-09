@@ -961,11 +961,19 @@ slide_info: false
 
 ## **Two-site entanglement**
 
-To explore **nonlocal entanglement**, we start from its simplest building block: the entanglement between **two sites** of the lattice (neighboring or not)
+<span style="display: block; height: 5px;"></span>
+
+To explore **nonlocal entanglement** we     
+start from the **simplest building block**: 
+
+-> the entanglement between **two sites**     
+&nbsp;&nbsp;&nbsp; (neighboring or farther in the lattice...)
+
+<span style="display: block; height: 5px;"></span>
 
 <v-click>
 
-For two sites, there are **physically distinct sources**:
+There are **physically distinct sources**:
 
 </v-click>
 
@@ -977,9 +985,11 @@ For two sites, there are **physically distinct sources**:
 
 </v-clicks>
 
+<span style="display: block; height: 5px;"></span>
+
 <v-click>
 
-**How do they shape the phase diagram of the Hubbard model?**
+**How do these shape the paramagnetic phase diagram of the Hubbard model?**
 
 </v-click>
 
@@ -1006,11 +1016,11 @@ title: Symmetries of a mixed Hubbard dimer 1
   <v-clicks>
 
   - The Hubbard model conserves the total charge and magnetization in the lattice     
-    --> $\rho_{ij}$ is **block-diagonal** in $N_{ij}$ and $m_{ij}$
-  - Of course, this does **not** imply a local conservation of $n_i$, $n_j$,
-    $m_i$ and $m_j$
-  - Off-diagonal **quantum amplitudes** (colored)
-    compete with classical probabilities (black)  
+    --> $\rho_{ij}$ is **block-diagonal** in $N_{ij}$ and $M_{ij}$
+  - Of course, this does **not** imply a local conservation of $n_{i\sigma}$, $n_{j\sigma}$
+    in $\rho_{ij}$
+  - Diagonal **classical probabilities** (black)
+    compete with **quantum amplitudes** (colors)  
     ==**->** entanglement between $i$ and $j$==
     <div class="flex justify-center my-4">
     <img src="/images/dimer_entangled.svg" width="200" />
@@ -1048,7 +1058,7 @@ transition: none
   - $\Delta n = 1$: one electron changes site    
     --> **hopping** amplitudes    
     ${\color{#F59D13}\rho_{t} \!=\, \mid \uparrow \rangle\langle \bullet\!\mid \otimes \mid\!\bullet \rangle\langle \uparrow \mid}$ (and many others)
-  - $\Delta n = 0$: charges frozen, spins exchanged    
+  - $\Delta n = 0$: charge frozen, spin exchanged    
     --> **antiferromagnetic** amplitude    
     ${\color{#3D81F6}\rho_{\uparrow\downarrow} \!=\, \mid \uparrow \rangle\langle \downarrow \mid \otimes \mid\downarrow\rangle\langle \uparrow\mid}$ (spin-singlets)
   - $\Delta n = 2$: holons and doublons swap sites    
@@ -1068,7 +1078,7 @@ transition: none
 ---
 
 
-<div class="neversink-fuchsia-light-scheme ns-c-bind-scheme"> 
+<div class="neversink-pink-light-scheme ns-c-bind-scheme"> 
 
 
 # &nbsp; Quantifying entanglement via partial transposing
@@ -1101,7 +1111,7 @@ title: Partial Transposing 2
 ---
 
 
-<div class="neversink-fuchsia-light-scheme ns-c-bind-scheme"> 
+<div class="neversink-pink-light-scheme ns-c-bind-scheme"> 
 
 
 # &nbsp; Quantifying entanglement via partial transposing 
@@ -1166,7 +1176,7 @@ title: Fermionic phases from local parity
 ---
 
 
-<div class="neversink-fuchsia-light-scheme ns-c-bind-scheme"> 
+<div class="neversink-pink-light-scheme ns-c-bind-scheme"> 
 
 # &nbsp; Fermionic phases from local parity
 </div>
@@ -1228,7 +1238,7 @@ transition: slide-up
 ---
 
 
-<div class="neversink-fuchsia-light-scheme ns-c-bind-scheme"> 
+<div class="neversink-pink-light-scheme ns-c-bind-scheme"> 
 
 
 # &nbsp; P-SSR amplitudes have trivial phases
