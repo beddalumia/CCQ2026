@@ -7,6 +7,7 @@ title: CCQ 2026
 theme: neversink
 neversink_slug: "CCQ 2026"
 transition: slide-up
+slide_info: false
 ---
 
 ## Local and quasilocal quantum resources in Hubbard systems
@@ -26,7 +27,7 @@ Research assistant at the Technische Universität Wien --- _Institut für Festk�
 ---
 layout: default
 title: Quantum resources
-slide_info: false
+slide_info: true
 ---
 
 # Quantum resources 
@@ -52,7 +53,7 @@ Assessing **quantum resources** is crucial to certify a given platform (e.g. a m
 
 <v-click>
 
-Our community's **bet** on the third quantum revolution:
+The quantum material's **bet** on the third quantum revolution:
 
 </v-click>
 
@@ -79,7 +80,7 @@ title: Different resource axes
 slide_info: false
 ---
 
-# Quantum resources of correlated fermions
+# Quantum resources: computational perspective
 
 <div class="flex justify-center mt-8">
 <img src="/images/resources.svg" class="w-full" />
@@ -96,7 +97,7 @@ transition: slide-up
 slide_info: false
 ---
 
-# Quantum resources of correlated fermions
+# Quantum resources: strongly correlated fermions
 
 <br>
 
@@ -125,11 +126,11 @@ For **correlated fermions** the usual focus is on
 
 <br />
 
-... we just started looking at **quantum magic**     
+... we also started looking at **quantum magic**     
 
 &nbsp;&nbsp;&nbsp;&nbsp; -> relevant for digital quantum circuits    
 
-&nbsp;&nbsp;&nbsp;&nbsp; -> very hard for mixed states     
+&nbsp;&nbsp;&nbsp;&nbsp; -> very hard to assess in mixed states     
 
 &nbsp;&nbsp;&nbsp;&nbsp; -> so far, only simple statements    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (local magic, Hubbard dimer)
@@ -142,13 +143,13 @@ For **correlated fermions** the usual focus is on
 
 ---
 layout: default
-title: Quantum and classical correlations 1
+title: Total vs quantum correlations 1
 transition: none
 ---
 
 <div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Quantum and classical correlations
+# &nbsp; Total vs quantum correlations
 </div>
 
 <div class="grid w-full h-fit grid-cols-5 grid-rows-1 mt-8 mb-auto">
@@ -168,12 +169,12 @@ transition: none
 
   <v-clicks>
 
-  1. **uncorrelated** states -> $T_\rho$    
-     mutual information
-  2. **separable** states -> $E_\rho$    
-     entanglement
-  3. **pseudo-classical** states -> $Q_\rho$    
-     quantum discord
+  1. **product** states     
+     -> $T_\rho$: mutual information
+  2. **separable** states   
+     -> $E_\rho$: entanglement
+  3. **pseudo-classical** states     
+     -> $Q_\rho$: quantum discord
 
   </v-clicks>
 
@@ -188,17 +189,17 @@ transition: none
   <img src="/images/fock_geometry_3.svg" class="absolute top-0 left-0 w-full" v-click="5" />
   <div v-click="[2, 3]" class="absolute left-0 w-full text-center text-2xl" style="top: 318.5px">
 
-  $\pi = \pi_\mathrm{A} \otimes \pi_\mathrm{B}$
+  $\pi = \pi_\mathrm{A} \otimes \pi_\mathrm{B} \otimes \pi_\mathrm{C} \dots$
 
   </div>
   <div v-click="[3, 4]" class="absolute left-0 w-full text-center text-2xl" style="top: 309.5px">
 
-  $\sigma = \sum_i p_i\, \sigma_\mathrm{A}^{(i)} \otimes \sigma_\mathrm{B}^{(i)}$
+  $\sigma = \sum_i p_i\, \sigma_\mathrm{A}^{(i)} \otimes \sigma_\mathrm{B}^{(i)} \otimes \sigma_\mathrm{C}^{(i)} \dots$
 
   </div>
   <div v-click="[4, 5]" class="absolute left-0 w-full text-center text-2xl" style="top: 309.5px">
 
-  $\chi = \sum_{a,b} p_{ab}\, |a\rangle\langle a| \otimes |b\rangle\langle b|$
+  $\small \chi = \sum_{a,b,c,\dots} p_{abc\dots}\, |a\rangle\langle a| \otimes |b\rangle\langle b| \otimes |c\rangle\langle c|\dots$
 
   </div>
   <div v-click="5" class="absolute left-0 w-full text-center text-3xl" style="top: 305px">
@@ -217,28 +218,43 @@ transition: none
 
 ---
 layout: image-right
-title: Quantum and classical correlations 2
+title: Total vs quantum correlations 2
 image: /images/fock_geometry_zoom.svg
 slide_info: false
 ---
 
 <div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Quantum and classical correlations
+# &nbsp; Classical correlations
 </div>
 
 <br />
 
-**Classical correlations** $C_\rho$: distance from the closest pseudo-classical state to the closest uncorrelated state
+**Classical correlations:**    
+Distance $\small C_\rho$ between the closest pseudo-classical state and the closest product state
 
 <v-click>
 
 $$
-T_\rho \;\geq\; Q_\rho + C_\rho
+T_\rho \;\leq\; Q_\rho + C_\rho
 $$
 
-&nbsp;&nbsp;&nbsp;&nbsp; mutual information $\geq$    
-&nbsp;&nbsp;&nbsp;&nbsp; quantum discord + classical correlations
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (triangular inequality)
+
+</v-click>
+
+<span style="display: block; height: 5px;"></span>
+
+<v-click>
+
+When $\small Q_\rho = 0$ one simply has
+
+$$
+T_\rho \equiv C_\rho
+$$
+
+-> the total correlations of a pseudo-classical    
+&nbsp;&nbsp;&nbsp; state are just its classical correlations
 
 </v-click>
 
@@ -253,9 +269,9 @@ layout: default
 title: Nongaussianity
 ---
 
-<div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
+<div class="neversink-sky-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Nongaussianity: the resource of correlated fermions
+# &nbsp; Nongaussianity: inter-particle fermionic correlations
 </div>
 
 <div class="grid w-full h-fit grid-cols-12 grid-rows-1 mt-6 mb-auto gap-x-6">
@@ -263,18 +279,13 @@ title: Nongaussianity
   <div class="grid-item col-span-6 ml-3.5"> 
 
   Free fermions are described by **Gaussian states**    
-  -> Slater determinants and    
-  &nbsp;&nbsp;&nbsp;&nbsp; Hartree-Fock thermal states
+
+  -> Hartree-Fock thermal (Gibbs) states      
+  &nbsp;&nbsp;&nbsp; [Slater determinants when pure]
 
   <v-click>
 
-  Strongly correlated electrons are **far from free**
-
-  </v-click>
-
-  <v-click at="3">
-
-  -> an unbiased measure of    
+  -> the distance from the free set quantifies   
   &nbsp;&nbsp;&nbsp;&nbsp; **correlations between electrons**
 
   </v-click>
@@ -283,20 +294,16 @@ title: Nongaussianity
 
   <div class="grid-item col-span-6">
 
-  <v-click at="2">
+  <v-click>
 
   **Nonfreeness:** distance from the closest free state<sup>1</sup>
   $$
   \begin{aligned}
-  \mathcal{N}(\rho) &= \min_{\rho_\mathrm{free}} S(\rho\,\|\,\rho_\mathrm{free}) \\
-  &= S(\gamma_\rho) + S(\mathbb{1}-\gamma_\rho) - S(\rho)
+  \mathcal{N}(\rho) &= \min_{\rho_\mathrm{free}} S(\rho\,\|\,\rho_\mathrm{free}) \\[1ex]
+  &= S(\gamma_\rho) + S(\mathbb{1}-\gamma_\rho) - S(\rho) \\[1ex]
+  \gamma_\rho &= \langle c_i^\dagger c_j \rangle\!: \, \text{one-body density matrix}
   \end{aligned}
   $$
-  <div class="text-center">
-
-  $\gamma_\rho$: one-body density matrix
-
-  </div>
 
   </v-click>
 
@@ -319,6 +326,7 @@ Illustration of the one-to-one relation between the set 𝔖 (light blue) of fre
 ---
 layout: default
 title: Stabilizer polytope
+transition: slide-left
 ---
 
 <div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
@@ -330,8 +338,7 @@ title: Stabilizer polytope
 
   <div class="grid-item col-span-2 ml-3.5"> 
 
-  Mixtures of stabilizer states form a **convex set**    
-  -> a **polytope**, whose vertices are the pure stabilizer states
+  Mixtures of stabilizer states form a **polytope**, whose vertices are pure stabilizer states
 
   <v-click>
 
@@ -358,6 +365,7 @@ title: Stabilizer polytope
 ---
 layout: default
 title: Stabilizer states in a nutshell
+transition: slide-left
 ---
 
 <div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
@@ -365,17 +373,21 @@ title: Stabilizer states in a nutshell
 # &nbsp; Stabilizer states in a nutshell
 </div>
 
-<div class="ml-3.5 mt-10 w-4/5">
+<div class="ml-3.5 mt-10">
 
-**Stabilizer states:** eigenstates of $N$ commuting Pauli strings    
+**Stabilizer states:**     
+eigenstates of $\small N$ commuting Pauli strings, with eigenvalue $\pm 1$   
+($\small N$ is the dimension of the one-body Hilbert space)    
+
 -> every Pauli expectation value is pinned to $\pm 1$ or $0$
 
 <v-click>
 
 <br />
 
-**Efficient representation:** an $N \times N$ tableau of Pauli matrices,    
-instead of $2^N$ amplitudes    
+**Efficient representation:**     
+an $N \times N$ tableau of Pauli matrices, instead of $2^N$ amplitudes    
+
 -> just as the one-body density matrix $\gamma$ for free fermions
 
 </v-click>
@@ -396,7 +408,7 @@ title: Why magic is a resource
 # &nbsp; Why magic is a quantum resource
 </div>
 
-<div class="ml-3.5 mt-10 w-4/5">
+<div class="ml-3.5 mt-10">
 
 Stabilizer states are **classically cheap**:
 
@@ -407,11 +419,21 @@ Stabilizer states are **classically cheap**:
 
 </v-clicks>
 
+<span style="display: block; height: 5px;"></span>
+
+<v-clicks>
+
+-> any genuine quantum advantage needs **quantum magic** (in digital quantum circuits)
+
+-> but magic states are at the same time very **hard to handle in quantum computers**
+
+</v-clicks>
+
+<span style="display: block; height: 15px;"></span>
+
 <v-click>
 
-<br />
-
--> any genuine quantum advantage needs **quantum magic**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ==**quantum magic $\simeq$ complexity of quantum computation**==
 
 </v-click>
 
@@ -638,7 +660,7 @@ title: No local quantum correlations
 
   <v-clicks>
 
-  -> pseudo-classical: ==**no quantum discord!**==<sup>2</sup>
+  -> pseudo-classical:<sup>2</sup> ==**no quantum discord!**==
 
   -> in particular separable: ==**no entanglement!**==
 
@@ -709,11 +731,11 @@ title: Local nonfreeness
   <br>
 
   $$
-  \rho_{i\uparrow} = \mathrm{tr}_\downarrow \rho_i = \begin{pmatrix} \langle n_{i\uparrow}\rangle & 0 \\ 0 & 1-\langle n_{i\uparrow}\rangle \end{pmatrix}
+  \rho_{i\uparrow} = \mathrm{Tr}_\downarrow \rho_i = \begin{pmatrix} \langle n_{i\uparrow}\rangle & 0 \\ 0 & 1-\langle n_{i\uparrow}\rangle \end{pmatrix}
   $$
 
   $$
-  \rho_{i\downarrow} = \mathrm{tr}_\uparrow \rho_i = \begin{pmatrix} \langle n_{i\downarrow}\rangle & 0 \\ 0 & 1-\langle n_{i\downarrow}\rangle \end{pmatrix}
+  \rho_{i\downarrow} = \mathrm{Tr}_\uparrow \rho_i = \begin{pmatrix} \langle n_{i\downarrow}\rangle & 0 \\ 0 & 1-\langle n_{i\downarrow}\rangle \end{pmatrix}
   $$
 
   </div>
@@ -723,11 +745,11 @@ title: Local nonfreeness
   <br>
 
   $$
-  \rho_{i\uparrow} = \mathrm{tr}_\downarrow \rho_i = \begin{pmatrix} {\color{#D8760E}\langle n_{i\uparrow}\rangle} & 0 \\ 0 & {\color{#A855F7}1-\langle n_{i\uparrow}\rangle} \end{pmatrix}
+  \rho_{i\uparrow} = \mathrm{Tr}_\downarrow \rho_i = \begin{pmatrix} {\color{#D8760E}\langle n_{i\uparrow}\rangle} & 0 \\ 0 & {\color{#A855F7}1-\langle n_{i\uparrow}\rangle} \end{pmatrix}
   $$
 
   $$
-  \rho_{i\downarrow} = \mathrm{tr}_\uparrow \rho_i = \begin{pmatrix} {\color{#D8760E}\langle n_{i\downarrow}\rangle} & 0 \\ 0 & {\color{#A855F7}1-\langle n_{i\downarrow}\rangle} \end{pmatrix}
+  \rho_{i\downarrow} = \mathrm{Tr}_\uparrow \rho_i = \begin{pmatrix} {\color{#D8760E}\langle n_{i\downarrow}\rangle} & 0 \\ 0 & {\color{#A855F7}1-\langle n_{i\downarrow}\rangle} \end{pmatrix}
   $$
 
   </div>
@@ -816,6 +838,8 @@ transition: slide-left
 
   - the **antiferromagnetic insulator** is the ground state at all interaction strengths $U/D$
   - local embedding (Gutzwiller/RISB) is pretty **close to DMFT, especially with ghosts**
+  - $\small I(\uparrow{:}\downarrow)$ reasonably **ranks** their ability to    
+    capture **electron-electron correlations**
   - local correlations $I(\uparrow{:}\downarrow)$ are **small**      
     ($\leq$ 25 $\times$smaller then the maximum!)
 
