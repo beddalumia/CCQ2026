@@ -1660,17 +1660,19 @@ layout: default
 title: Why not the quasiparticle weight
 ---
 
-<div class="neversink-violet-light-scheme ns-c-bind-scheme"> 
+<div class="neversink-blue-scheme ns-c-bind-scheme"> 
 
 # &nbsp; Backup: why not the quasiparticle weight?
 </div>
 
-<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-6 mb-auto">
+<div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
   <div class="grid-item grid-col-span-2 flex justify-center"><img src="/images/sun_mutual_info.svg" class="h-72 w-auto" /></div>
   <div class="grid-item grid-col-span-2 flex justify-center"><img src="/images/sun_quasiparticle.svg" class="h-72 w-auto" /></div>
 </div>
 
-SU(2) and SU(4) Mott transitions both destroy the quasiparticles ($Z \to 0$), with **very different** local correlations
+<span style="display: block; height: 5px;"></span>
+
+SU(2) and SU(4) MITs both destroy the quasiparticles ($\small Z \to 0$), with **very different** local correlations
 
 <v-click>
 
@@ -1826,10 +1828,10 @@ title: Why the negativity
 ---
 
 
-<div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
+<div class="neversink-pink-light-scheme ns-c-bind-scheme"> 
 
 
-# &nbsp; Backup: why the negativity? Is zero really zero?
+# &nbsp; Backup: Why the negativity? Is zero really zero?
 </div>
 
 <div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
@@ -1890,7 +1892,7 @@ transition: slide-up
 
   - The _qualitative_ behavior of the symmetry-resolved components matches in the two frameworks
 
-  - ${\color{#3D81F6}E_{\uparrow\downarrow}}$ captures the well-known RVB singlet character in the atomic limit
+  - ${\color{#3D81F6}E_{\uparrow\downarrow}}$ captures the well-known AFM singlet character in the atomic limit
 
   - Both ${\color{#F59D13}E_{t}}$ and ${\color{#FB2D45}E_\mathrm{hd}}$ simply decrease as the
   interaction grows stronger
@@ -2125,7 +2127,7 @@ title: Backup Magic 1 stabilizer states
 
 <div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Backup: quantum magic: stabilizer states
+# &nbsp; Backup: Stabilizer states
 </div>
 
 <div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
@@ -2179,7 +2181,7 @@ title: Backup Magic 2 Clifford operations
 
 <div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Backup: quantum magic: Clifford operations
+# &nbsp; Backup: Clifford operations
 </div>
 
 <div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
@@ -2242,7 +2244,7 @@ title: Backup Magic 3 tableau
 
 <div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Backup: stabilizer states are classically cheap
+# &nbsp; Backup: Stabilizer states are classically cheap
 </div>
 
 <div class="grid w-full h-fit grid-cols-4 grid-rows-1 mt-10 mb-auto">
@@ -2308,7 +2310,7 @@ title: Backup Magic 4 Gottesman-Knill
 # &nbsp; Backup: Clifford circuits are classically cheap
 </div>
 
-<div class="ml-3.5 mt-10 w-4/5">
+<div class="ml-3.5 mt-10">
 
 A Clifford gate maps each stabilizer into another Pauli string    
 -> update the **tableau**, never the $2^N$ amplitudes
@@ -2325,7 +2327,8 @@ Each Clifford operation: at most $\mathcal{O}(N^2)$ bit operations on the tablea
 
 <br />
 
--> **Gottesman–Knill theorem:** any Clifford circuit acting on stabilizer states is efficiently simulated on a classical computer
+**Gottesman–Knill theorem:**     
+any Clifford circuit acting on stabilizer states is efficiently simulated on a classical computer
 
 </v-click>
 
@@ -2343,7 +2346,7 @@ title: Backup Magic 5 error correction
 
 <div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Backup: why it matters: error correction is tamed
+# &nbsp; Backup: Stabilizers are friends to quantum error correction
 </div>
 
 <div class="ml-3.5 mt-10 w-4/5">
@@ -2381,7 +2384,7 @@ title: Backup Magic 6 the price
 
 <div class="neversink-orange-light-scheme ns-c-bind-scheme"> 
 
-# &nbsp; Backup: the price: quantum magic
+# &nbsp; Backup: Nonstabilizerness and the cost of quantumness
 </div>
 
 <div class="ml-3.5 mt-10 w-4/5">
