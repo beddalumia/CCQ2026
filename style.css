@@ -3,3 +3,9 @@
 .img-stack .slidev-vclick-hidden {
   opacity: 0 !important;
 }
+
+/* hide the theme's slide-info badge (it counts the backup slides too);
+   slide-bottom.vue in the project root draws a replacement */
+footer.full-width {
+  display: none !important;
+}
